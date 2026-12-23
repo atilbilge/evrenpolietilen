@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 200" fill="none" role="img" aria-label="Evren Polietilen">
+  <g>
+    <path d="M4 100 A96 32 0 0 1 196 100" transform="rotate(-28 100 100)" fill="none" stroke-linecap="round" stroke="#11806a" stroke-width="13"/>
+    <path d="M100 34 L157 67 L157 133 L100 166 L43 133 L43 67 Z" fill="#ffffff" stroke="#1d2635" stroke-width="15" stroke-linejoin="round"/>
+    <circle cx="100" cy="100" r="21" fill="#11806a"/>
+    <path d="M196 100 A96 32 0 0 1 4 100" transform="rotate(-28 100 100)" fill="none" stroke-linecap="round" stroke="#ffffff" stroke-width="27"/>
+    <path d="M196 100 A96 32 0 0 1 4 100" transform="rotate(-28 100 100)" fill="none" stroke-linecap="round" stroke="#11806a" stroke-width="13"/>
+  </g>
+  <text x="230" y="112" textLength="440" lengthAdjust="spacingAndGlyphs" style="font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:108px;letter-spacing:4px" fill="#1d2635">EVREN</text>
+  <text x="232" y="172" textLength="436" lengthAdjust="spacing" style="font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:40px" fill="#11806a">POLİETİLEN</text>
+</svg>

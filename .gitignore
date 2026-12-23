@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Raw source uploads & private invoice screenshots (not part of production site)
+WhatsApp Image*
+enhanced/
+/*.webp
+/*.jpeg
+/*.jpg
+node_modules/
