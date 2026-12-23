@@ -695,6 +695,7 @@ html[dir="rtl"] .hero-map-shift {
 #avantajlar,
 #sektorler,
 #galeri,
+#sss,
 #teklif {
   content-visibility: auto;
   contain-intrinsic-size: auto 600px;
@@ -1165,6 +1166,62 @@ html[dir="rtl"] .hero-map-shift {
   font-weight: 600;
 }
 
+/* FAQ Accordion */
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 860px;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.2rem 1.25rem;
+  transition: border-color 0.15s ease;
+}
+
+.faq-item[open] {
+  border-color: var(--accent);
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.95rem 0;
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  margin: 0 0 1rem;
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
 /* Contact & RFQ */
 .contact-layout {
   display: grid;
@@ -1484,6 +1541,20 @@ html[dir="rtl"] .field select {
   text-align: end;
 }
 
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem 1.1rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.84rem;
+  color: #cbd5e1;
+}
+
+.footer-links a:hover {
+  color: var(--accent-light);
+}
+
 .footer-phone {
   display: inline-block;
   font-size: 1.1rem;
@@ -1691,6 +1762,9 @@ html[dir="rtl"] .field select {
   }
   .footer-right {
     text-align: start;
+  }
+  .footer-links {
+    justify-content: flex-start;
   }
   .site-footer {
     padding-bottom: 6.25rem;
