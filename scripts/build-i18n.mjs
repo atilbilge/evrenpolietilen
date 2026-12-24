@@ -177,6 +177,22 @@ for (const lang of ['en', 'ar']) {
     }
   });
 
+  // 10. Right-align SVG map tooltip bullets & text in Arabic RTL
+  if (lang === 'ar') {
+    html = html.replace(
+      /<g class="map-tooltip-inner">([\s\S]*?)<\/g>/g,
+      (block, inner) => {
+        const wMatch = inner.match(/<rect width="(\d+)"/);
+        if (!wMatch) return block;
+        const w = Number(wMatch[1]);
+        const updated = inner
+          .replace(/<circle cx="12"/, `<circle cx="${w - 12}"`)
+          .replaceAll('<text x="21"', `<text x="${w - 21}" text-anchor="end" direction="rtl"`);
+        return `<g class="map-tooltip-inner">${updated}</g>`;
+      }
+    );
+  }
+
   const outDir = path.join(ROOT, lang);
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
