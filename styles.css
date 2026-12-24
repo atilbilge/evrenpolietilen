@@ -2233,6 +2233,37 @@ html[dir="rtl"] .field select {
   padding-top: 1.25rem;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   padding-inline-end: 11rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.4rem 0.75rem;
+  flex-wrap: wrap;
+}
+
+.footer-sep {
+  color: #475569;
+  font-size: 0.8rem;
+  user-select: none;
+}
+
+.footer-copy {
+  margin: 0;
+}
+
+.footer-credit {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #64748b;
+}
+
+.footer-credit a {
+  color: #94a3b8;
+  font-weight: 600;
+  transition: color 0.15s ease;
+}
+
+.footer-credit a:hover {
+  color: var(--accent-light);
 }
 
 /* Floating WhatsApp */
