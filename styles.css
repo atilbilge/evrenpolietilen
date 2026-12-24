@@ -1383,16 +1383,22 @@ html[dir="rtl"] .hero-map-shift {
 }
 
 .calc-unit-btn {
-  border: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  border: 1px solid transparent;
   background: transparent;
   color: var(--muted);
   font-family: inherit;
   font-size: 0.84rem;
   font-weight: 700;
-  padding: 0.58rem 0.5rem;
+  line-height: 1.2;
+  text-align: center;
+  padding: 0.55rem 0.5rem;
   border-radius: 7px;
   cursor: pointer;
-  transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .calc-unit-btn:hover {
@@ -2385,6 +2391,24 @@ html[dir="rtl"] .field select {
   }
   .calc-unit-group {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    background: transparent;
+    border: 0;
+    padding: 0;
+    gap: 0.55rem;
+  }
+  .calc-unit-btn {
+    min-height: 44px;
+    background: var(--surface-alt);
+    border-color: var(--border);
+    border-radius: 10px;
+    color: var(--navy);
+    padding: 0.6rem 0.65rem;
+    font-size: 0.86rem;
+  }
+  .calc-unit-btn.is-active {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
   }
   .custom-request-card .btn {
     width: 100%;
