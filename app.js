@@ -9,11 +9,71 @@ const I18N = {
     topBadge: "28 Yıllık Tecrübe • Türkiye'nin 81 İline & İhracata Hemen Teslim",
     brandSub: 'HDPE & LDPE Hammadde İthalat & İhracat',
     navProducts: 'HDPE & LDPE Ürünleri',
+    navCompare: 'Karşılaştırma',
+    navCalc: 'Tonaj Hesaplayıcı',
+    navProcess: 'Nasıl Çalışıyoruz?',
     navAdvantages: 'Neden Biz?',
     navSectors: 'Sektörler',
     navGallery: 'Sevkiyat Galerisi',
     navFaq: 'SSS',
     navContact: 'İletişim',
+    jumpCalcBtn: 'Tonaj Hesapla',
+    downloadPdfBtn: 'Ürün Listesi İndir (PDF)',
+    compareKicker: 'TEKNİK ÖZET',
+    compareTitle: 'Ürün Kodları Karşılaştırma Tablosu',
+    compareSubtitle:
+      'Tüm HDPE ve LDPE kalitelerini işleme yöntemi, UV dayanımı ve kullanım alanına göre yan yana inceleyin.',
+    colCode: 'Kod',
+    colPolymer: 'Polimer',
+    colMethod: 'İşleme Yöntemi',
+    colUv: 'UV / Özellik',
+    colUsage: 'Kullanım Alanı',
+    colAction: 'Teklif',
+    tblAskBtn: 'Fiyat Sor',
+    uvStabilized: 'UV Katkılı',
+    uvHighFlow: 'UV + Yüksek Akış',
+    uvStandard: 'Standart',
+    calcKicker: 'LOJİSTİK & TONAJ HESAPLAYICI',
+    calcTitle: 'Tonaj, Palet ve 25 kg Çuval Hesaplayıcı',
+    calcSubtitle:
+      'İhtiyacınız olan miktarı girin; kaç çuval, kaç palet ve tırın ne kadarı ettiğini anında hesaplayıp tek tıkla fiyat isteyin.',
+    calcUnitLabel: 'Hesaplama Birimi',
+    unitTon: 'Ton',
+    unitPallet: 'Palet',
+    unitBag: 'Çuval (25 kg)',
+    unitTruck: 'Tır',
+    calcAmountLabel: 'Miktar',
+    calcGradeLabel: 'Ürün Kodu (Opsiyonel)',
+    calcGradeAny: 'Genel HDPE / LDPE',
+    calcPresetsLabel: 'Hızlı Seçim:',
+    preset1: '1 Ton',
+    preset2: '5 Ton',
+    preset3: '10 Palet',
+    preset4: '1 Tır (24,75 Ton)',
+    calcFootnote:
+      '* Standart 25 kg orijinal çuval, 1 palet ≈ 1.375 kg (55 çuval) ve 1 tır ≈ 24.750 kg (18 palet) baz alınarak hesaplanır.',
+    calcResultKicker: 'TAHMİNİ SEVKİYAT ÖZETİ',
+    calcResWeight: 'Toplam Ağırlık',
+    calcResBags: '25 kg Çuval',
+    calcResBagsUnit: 'Orijinal Çuval',
+    calcResPallets: 'Tahmini Palet',
+    calcResPalletsUnit: 'Streçli Palet',
+    calcResTruck: 'Tır Doluluğu',
+    calcResTruckUnit: 'Standart Tır',
+    calcWaCta: "Bu Miktarla WhatsApp'tan Fiyat Al",
+    processKicker: 'NASIL ÇALIŞIYORUZ?',
+    processTitle: 'Siparişten Teslimata 3 Adımda Hızlı Tedarik',
+    processSubtitle:
+      'Aracısız ve deposuz hızlı akış modelimizle fabrikanızın hammadde ihtiyacını bekletmeden karşılıyoruz.',
+    step1Title: 'Kod & Tonaj Paylaşın',
+    step1Desc:
+      'İhtiyacınız olan HDPE veya LDPE kalite kodunu, miktarı ve teslimat ilini telefon ya da WhatsApp üzerinden iletin.',
+    step2Title: 'Aracısız Anlık Fiyat Alın',
+    step2Desc:
+      'İlk el kaynaklardan günlük piyasa ve kur verisine göre aracı komisyonu olmadan en rekabetçi fiyat teklifinizi hemen alın.',
+    step3Title: 'Anlaşmalı Lojistikle Adrese Teslim',
+    step3Desc:
+      'Onayınızla birlikte orijinal 25 kg streçli paletler anlaşmalı nakliye firmalarımızla 81 ile veya ihracat noktanıza güvenle sevk edilir.',
     ctaQuote: 'Teklif Al',
     heroKicker: '28 YILLIK SEKTÖR TECRÜBESİ • ARACISIZ HDPE & LDPE TEDARİKİ',
     heroTitlePrefix: 'Doğrudan Kaynaktan, Uygun Fiyatlı',
@@ -50,6 +110,7 @@ const I18N = {
     filterBlow: 'HDPE Şişirme',
     filterFilm: 'HDPE Film',
     filterLdpe: 'LDPE Film',
+    filterRoto: 'Rotasyon',
     filterPipe: 'Boru & Compound',
     searchLabel: 'Kod, ürün veya kullanım alanı ara',
     searchPlaceholder: 'BL3, EX5, 62N07 UV, LFI2047A ara...',
@@ -79,7 +140,7 @@ const I18N = {
     faqKicker: 'SIKÇA SORULAN SORULAR',
     faqTitle: 'HDPE & LDPE Tedariki Hakkında Merak Edilenler',
     faq1Q: 'Hangi HDPE ve LDPE kalite kodlarını tedarik ediyorsunuz?',
-    faq1A: 'HDPE Şişirme (BL3, 6200, HBM5510), HDPE Film (EX5, HFI 5110), HDPE Enjeksiyon (3840, 62N07 UV, 54B04 UV, 52B18 UV), LDPE Film (LFI2047A, LFI2119) ve Polyethylene Compound boru kalitelerini doğrudan kaynaktan tedarik ediyoruz.',
+    faq1A: 'HDPE Şişirme (BL3, 6200, HBM5510), HDPE Film (EX5, HFI 5110), HDPE Enjeksiyon (62N07 UV, 54B04 UV, 52B18 UV), Rotasyonel Kalıplama (MD/HDPE 3840), LDPE Film (LFI2047A, LFI2119) ve Polyethylene Compound boru kalitelerini doğrudan kaynaktan tedarik ediyoruz.',
     faq2Q: "Türkiye'nin hangi illerine sevkiyat yapıyorsunuz?",
     faq2A: "Anlaşmalı lojistik firmalarımız aracılığıyla İzmir, İstanbul, Gaziantep, Bursa ve Ankara başta olmak üzere Türkiye'nin 81 iline hızlı teslimat sağlıyoruz.",
     faq3Q: 'Güncel HDPE ve LDPE fiyat teklifini nasıl alabilirim?',
@@ -88,6 +149,11 @@ const I18N = {
     faq4A: 'Tüm polietilen hammaddeler orijinal 25 kg çuvallarda, streçli paletler halinde sevkiyata hazır olarak teslim edilir.',
     faq5Q: 'Yurt dışına ihracat yapıyor musunuz?',
     faq5A: 'Evet, yurt içi 81 il teslimatının yanı sıra Avrupa, Akdeniz ve bölge ülkelerine ihracat sevkiyatı da gerçekleştiriyoruz.',
+    faq6Q: 'Listede olmayan bir ürün veya kalite talep edebilir miyim?',
+    faq6A: 'Evet. Sitede yer alan kodların dışında farklı HDPE, LDPE, LLDPE, PP ve diğer polimer kaliteleri için de +90 533 257 90 48 numaralı telefon ve WhatsApp hattımızdan bize ulaşabilirsiniz; ihtiyacınıza uygun ürünü ilk el kaynaklardan tedarik ediyoruz.',
+    customTitle: 'Aradığınız ürün listede yok mu?',
+    customDesc: 'Yukarıdaki kodların dışında farklı HDPE, LDPE, LLDPE, PP veya diğer polimer kaliteleri için de bize ulaşın; talebinize uygun ürünü ilk el kaynaklardan sizin için tedarik edelim.',
+    customWaBtn: 'Özel Ürün Talebi Gönder',
     contactKicker: 'HIZLI TEKLİF & İLETİŞİM',
     contactTitle: 'Güncel HDPE & LDPE Fiyatı İçin Hemen Ulaşın',
     contactDesc:
@@ -129,7 +195,7 @@ const I18N = {
     specPack: 'Paketleme',
     cardTdsNote: 'Güncel parti TDS & COA talep üzerine iletilir.',
     cardWaBtn: "WhatsApp'tan Fiyat Sor",
-    emptyProducts: 'Aramanıza uygun ürün kodu bulunamadı. Farklı bir filtre deneyin veya WhatsApp üzerinden direkt sorun.',
+    emptyProducts: 'Aramanıza uygun ürün kodu bulunamadı. Listede olmayan ürünler için de WhatsApp üzerinden bize direkt ulaşabilirsiniz.',
   },
   en: {
     pageTitle: 'Evren Polietilen | Direct HDPE & LDPE Resin Supply',
@@ -139,11 +205,71 @@ const I18N = {
     topBadge: '28 Years of Experience • Immediate Delivery Across Turkey & Export',
     brandSub: 'HDPE & LDPE Raw Material Import & Export',
     navProducts: 'HDPE & LDPE Grades',
+    navCompare: 'Compare Grades',
+    navCalc: 'Tonnage Calculator',
+    navProcess: 'How It Works',
     navAdvantages: 'Why Us?',
     navSectors: 'Sectors',
     navGallery: 'Shipment Gallery',
     navFaq: 'FAQ',
     navContact: 'Contact',
+    jumpCalcBtn: 'Calculate Tonnage',
+    downloadPdfBtn: 'Download Product List (PDF)',
+    compareKicker: 'TECHNICAL SUMMARY',
+    compareTitle: 'Grade Comparison Table',
+    compareSubtitle:
+      'Compare all HDPE and LDPE grades side-by-side by processing method, UV resistance, and primary applications.',
+    colCode: 'Code',
+    colPolymer: 'Polymer',
+    colMethod: 'Process',
+    colUv: 'UV / Feature',
+    colUsage: 'Application',
+    colAction: 'Quote',
+    tblAskBtn: 'Ask Price',
+    uvStabilized: 'UV Stabilized',
+    uvHighFlow: 'UV + High Flow',
+    uvStandard: 'Standard',
+    calcKicker: 'LOGISTICS & TONNAGE CALCULATOR',
+    calcTitle: 'Tonnage, Pallet & 25 kg Bag Calculator',
+    calcSubtitle:
+      'Enter your target quantity to calculate 25 kg bags, wrapped pallets, and truckload share, then request a WhatsApp quote in one click.',
+    calcUnitLabel: 'Calculation Unit',
+    unitTon: 'Tons',
+    unitPallet: 'Pallets',
+    unitBag: 'Bags (25 kg)',
+    unitTruck: 'Truckload',
+    calcAmountLabel: 'Quantity',
+    calcGradeLabel: 'Grade Code (Optional)',
+    calcGradeAny: 'General HDPE / LDPE',
+    calcPresetsLabel: 'Quick Select:',
+    preset1: '1 Ton',
+    preset2: '5 Tons',
+    preset3: '10 Pallets',
+    preset4: '1 Truck (24.75 T)',
+    calcFootnote:
+      '* Based on standard 25 kg original bags, 1 pallet ≈ 1,375 kg (55 bags), and 1 standard truck ≈ 24,750 kg (18 pallets).',
+    calcResultKicker: 'ESTIMATED SHIPMENT SUMMARY',
+    calcResWeight: 'Total Weight',
+    calcResBags: '25 kg Bags',
+    calcResBagsUnit: 'Original Bags',
+    calcResPallets: 'Estimated Pallets',
+    calcResPalletsUnit: 'Wrapped Pallets',
+    calcResTruck: 'Truckload Share',
+    calcResTruckUnit: 'Standard Truck',
+    calcWaCta: 'Request Quote for This Quantity',
+    processKicker: 'HOW WE WORK',
+    processTitle: 'From Inquiry to Delivery in 3 Fast Steps',
+    processSubtitle:
+      'Our direct-sourcing, zero-middleman workflow keeps your factory supplied without delays.',
+    step1Title: 'Share Grade & Tonnage',
+    step1Desc:
+      'Send your required HDPE or LDPE grade code, quantity, and delivery city or export destination via WhatsApp or phone.',
+    step2Title: 'Get Direct Instant Pricing',
+    step2Desc:
+      'Receive a competitive, zero-middleman quote based on live daily market and FX rates directly from first-hand sources.',
+    step3Title: 'Fast Delivery to Your Door',
+    step3Desc:
+      'Upon confirmation, original 25 kg palletized bags are dispatched promptly across all 81 provinces of Turkey or for export.',
     ctaQuote: 'Get Quote',
     heroKicker: '28 YEARS IN THE INDUSTRY • DIRECT HDPE & LDPE SOURCING',
     heroTitlePrefix: 'Direct-from-Source, Competitive',
@@ -180,6 +306,7 @@ const I18N = {
     filterBlow: 'HDPE Blow Molding',
     filterFilm: 'HDPE Film',
     filterLdpe: 'LDPE Film',
+    filterRoto: 'Rotomolding',
     filterPipe: 'Pipe & Compound',
     searchLabel: 'Search grade code or application',
     searchPlaceholder: 'Search BL3, EX5, 62N07 UV, LFI2047A...',
@@ -209,7 +336,7 @@ const I18N = {
     faqKicker: 'FREQUENTLY ASKED QUESTIONS',
     faqTitle: 'About HDPE & LDPE Raw Material Supply',
     faq1Q: 'Which HDPE and LDPE grades do you supply?',
-    faq1A: 'We supply HDPE Blow Molding (BL3, 6200, HBM5510), HDPE Film (EX5, HFI 5110), HDPE Injection (3840, 62N07 UV, 54B04 UV, 52B18 UV), LDPE Film (LFI2047A, LFI2119), and Polyethylene Compound pipe grades.',
+    faq1A: 'We supply HDPE Blow Molding (BL3, 6200, HBM5510), HDPE Film (EX5, HFI 5110), HDPE Injection (62N07 UV, 54B04 UV, 52B18 UV), Rotational Molding (MD/HDPE 3840), LDPE Film (LFI2047A, LFI2119), and Polyethylene Compound pipe grades.',
     faq2Q: 'Where do you deliver across Turkey?',
     faq2A: 'We deliver nationwide to all 81 provinces of Turkey — including Izmir, Istanbul, Gaziantep, Bursa, and Ankara — via contracted logistics partners.',
     faq3Q: 'How can I get today’s HDPE & LDPE price quote?',
@@ -218,6 +345,11 @@ const I18N = {
     faq4A: 'All polyethylene resins are supplied in original 25 kg bags on stretch-wrapped pallets ready for dispatch.',
     faq5Q: 'Do you handle international export shipments?',
     faq5A: 'Yes, alongside nationwide delivery in Turkey, we export to Europe, the Mediterranean, and regional markets.',
+    faq6Q: 'Can I request a product or grade that is not listed?',
+    faq6A: 'Yes. Beyond the grades listed on this site, you can contact us via phone or WhatsApp at +90 533 257 90 48 for other HDPE, LDPE, LLDPE, PP and polymer grades; we source the right material directly from first-hand suppliers.',
+    customTitle: "Can't find the grade you need?",
+    customDesc: 'Beyond the codes listed above, contact us for other HDPE, LDPE, LLDPE, PP or polymer grades — we source the right material for you directly from first-hand suppliers.',
+    customWaBtn: 'Send a Custom Request',
     contactKicker: 'FAST RFQ & CONTACT',
     contactTitle: 'Contact Us for Today’s HDPE & LDPE Price',
     contactDesc:
@@ -259,7 +391,7 @@ const I18N = {
     specPack: 'Packaging',
     cardTdsNote: 'Current lot TDS & COA available on request.',
     cardWaBtn: 'Ask Price on WhatsApp',
-    emptyProducts: 'No matching grade code found. Try another filter or message us directly on WhatsApp.',
+    emptyProducts: 'No matching grade code found. For products not on the list, you can still message us directly on WhatsApp.',
   },
   ar: {
     pageTitle: 'إيفرين بولي إيثيلين | توريد خام HDPE و LDPE',
@@ -269,11 +401,71 @@ const I18N = {
     topBadge: 'خبرة 28 عاماً • تسليم فوري إلى جميع ولايات تركيا والتصدير',
     brandSub: 'استيراد وتصدير خام البولي إيثيلين HDPE و LDPE',
     navProducts: 'منتجات HDPE و LDPE',
+    navCompare: 'مقارنة الأكواد',
+    navCalc: 'حاسبة الكميات',
+    navProcess: 'كيف نعمل؟',
     navAdvantages: 'لماذا نحن؟',
     navSectors: 'القطاعات',
     navGallery: 'معرض الشحنات',
     navFaq: 'الأسئلة الشائعة',
     navContact: 'اتصل بنا',
+    jumpCalcBtn: 'حاسبة الكميات',
+    downloadPdfBtn: 'تحميل قائمة المنتجات (PDF)',
+    compareKicker: 'ملخص فني',
+    compareTitle: 'جدول مقارنة أكواد المنتجات',
+    compareSubtitle:
+      'قارن جميع درجات HDPE و LDPE جنباً إلى جنب حسب طريقة التصنيع ومقاومة الأشعة فوق البنفسجية ومجالات الاستخدام.',
+    colCode: 'الكود',
+    colPolymer: 'البوليمر',
+    colMethod: 'طريقة التصنيع',
+    colUv: 'مقاومة UV / الميزة',
+    colUsage: 'مجال الاستخدام',
+    colAction: 'السعر',
+    tblAskBtn: 'اطلب السعر',
+    uvStabilized: 'معالج ضد UV',
+    uvHighFlow: 'UV + تدفق عالي',
+    uvStandard: 'قياسي',
+    calcKicker: 'حاسبة الشحن والكميات',
+    calcTitle: 'حاسبة الأطنان والطبليات وأكياس 25 كجم',
+    calcSubtitle:
+      'أدخل الكمية المطلوبة لحساب عدد الأكياس والطبليات ونسبة امتلاء الشاحنة، ثم اطلب السعر عبر واتساب بضغطة زر.',
+    calcUnitLabel: 'وحدة الحساب',
+    unitTon: 'طن',
+    unitPallet: 'طبلية',
+    unitBag: 'كيس (25 كجم)',
+    unitTruck: 'شاحنة',
+    calcAmountLabel: 'الكمية',
+    calcGradeLabel: 'كود الخام (اختياري)',
+    calcGradeAny: 'خام HDPE / LDPE عام',
+    calcPresetsLabel: 'اختيار سريع:',
+    preset1: '1 طن',
+    preset2: '5 طن',
+    preset3: '10 طبليات',
+    preset4: '1 شاحنة (24.75 طن)',
+    calcFootnote:
+      '* الحساب مبني على أكياس 25 كجم أصلية، الطبلية ≈ 1,375 كجم (55 كيساً) والشاحنة ≈ 24,750 كجم (18 طبلية).',
+    calcResultKicker: 'ملخص الشحنة التقديري',
+    calcResWeight: 'الوزن الإجمالي',
+    calcResBags: 'أكياس 25 كجم',
+    calcResBagsUnit: 'كيس أصلي',
+    calcResPallets: 'عدد الطبليات',
+    calcResPalletsUnit: 'طبلية مغلفة',
+    calcResTruck: 'امتلاء الشاحنة',
+    calcResTruckUnit: 'شاحنة قياسية',
+    calcWaCta: 'اطلب السعر لهذه الكمية عبر واتساب',
+    processKicker: 'كيف نعمل؟',
+    processTitle: 'من الطلب إلى التسليم في 3 خطوات سريعة',
+    processSubtitle:
+      'نموذج التوريد المباشر بدون وسطاء يضمن وصول الخام لمصنعك بأسرع وقت وأفضل سعر.',
+    step1Title: 'شارك الكود والكمية',
+    step1Desc:
+      'أرسل لنا كود خام HDPE أو LDPE المطلوب والكمية ومدينة التسليم عبر الهاتف أو واتساب.',
+    step2Title: 'احصل على سعر مباشر فوراً',
+    step2Desc:
+      'نقدم لك أفضل سعر يومي مباشرة من المصدر دون عمولات وسطاء وفق أسعار السوق اللحظية.',
+    step3Title: 'تسليم سريع إلى مصنعك',
+    step3Desc:
+      'فور التأكيد يتم شحن الطبليات الأصلية سعة 25 كجم عبر شركات الشحن المتعاقدة إلى جميع ولايات تركيا أو للتصدير.',
     ctaQuote: 'اطلب عرض سعر',
     heroKicker: 'خبرة 28 عاماً في القطاع • توريد مباشر لخام HDPE و LDPE',
     heroTitlePrefix: 'مباشرة من المصدر بأسعار منافسة',
@@ -310,6 +502,7 @@ const I18N = {
     filterBlow: 'HDPE نفخ',
     filterFilm: 'HDPE أفلام',
     filterLdpe: 'LDPE أفلام',
+    filterRoto: 'قولبة دورانية',
     filterPipe: 'أنابيب وكومباوند',
     searchLabel: 'ابحث عن الكود أو الاستخدام',
     searchPlaceholder: 'ابحث عن BL3, EX5, 62N07 UV, LFI2047A...',
@@ -335,7 +528,7 @@ const I18N = {
     faqKicker: 'الأسئلة الشائعة',
     faqTitle: 'أسئلة متكررة حول توريد خامات HDPE و LDPE',
     faq1Q: 'ما هي أكواد ودرجات HDPE و LDPE التي توفرونها؟',
-    faq1A: 'نوفر درجات HDPE للنفخ (BL3, 6200, HBM5510)، وHDPE للأفلام (EX5, HFI 5110)، وHDPE للحقن (3840, 62N07 UV, 54B04 UV, 52B18 UV)، وLDPE للأفلام (LFI2047A, LFI2119)، وكومباوند الأنابيب.',
+    faq1A: 'نوفر درجات HDPE للنفخ (BL3, 6200, HBM5510)، وHDPE للأفلام (EX5, HFI 5110)، وHDPE للحقن (62N07 UV, 54B04 UV, 52B18 UV)، والقولبة الدورانية (MD/HDPE 3840)، وLDPE للأفلام (LFI2047A, LFI2119)، وكومباوند الأنابيب.',
     faq2Q: 'إلى أي ولايات في تركيا تقومون بالشحن؟',
     faq2A: 'نوفر التسليم السريع إلى جميع ولايات تركيا الـ 81 عبر شركات شحن لوجستية متعاقدة.',
     faq3Q: 'كيف يمكنني الحصول على عرض سعر يومي؟',
@@ -344,6 +537,11 @@ const I18N = {
     faq4A: 'جميع خامات البولي إيثيلين تأتي في أكياس أصلية وزن 25 كجم مغلفة على طبليات جاهزة للشحن.',
     faq5Q: 'هل تقومون بالتصدير إلى خارج تركيا؟',
     faq5A: 'نعم، بالإضافة إلى الشحن الداخلي في تركيا، نوفر شحنات التصدير إلى أوروبا والأسواق الإقليمية.',
+    faq6Q: 'هل يمكنني طلب منتج أو درجة غير موجودة في القائمة؟',
+    faq6A: 'نعم. بالإضافة إلى الأكواد المعروضة، يمكنك التواصل معنا عبر الهاتف أو واتساب على +90 533 257 90 48 لطلب درجات أخرى من HDPE و LDPE و LLDPE و PP وغيرها، ونوفرها لك مباشرة من المصدر.',
+    customTitle: 'لم تجد الخام الذي تبحث عنه؟',
+    customDesc: 'بالإضافة إلى الأكواد المذكورة أعلاه، تواصل معنا لطلب درجات أخرى من HDPE أو LDPE أو LLDPE أو PP أو بوليمرات أخرى، وسنوفر لك الخام المناسب مباشرة من المصدر.',
+    customWaBtn: 'أرسل طلباً خاصاً',
     contactKicker: 'طلب عرض سعر والتواصل',
     contactTitle: 'تواصل معنا للحصول على سعر HDPE و LDPE اليوم',
     contactDesc:
@@ -385,7 +583,7 @@ const I18N = {
     specPack: 'التعبئة',
     cardTdsNote: 'تتوفر شهادات TDS و COA للدفعة الحالية عند الطلب.',
     cardWaBtn: 'اسأل عن السعر عبر واتساب',
-    emptyProducts: 'لم يتم العثور على كود مطابق. جرب فلتر آخر أو تواصل معنا مباشرة عبر واتساب.',
+    emptyProducts: 'لم يتم العثور على كود مطابق. للمنتجات غير المدرجة في القائمة يمكنك التواصل معنا مباشرة عبر واتساب.',
   },
 };
 
@@ -419,17 +617,17 @@ const PRODUCTS = [
     image: 'assets/images/ilam-hdpe-cuval.jpg',
     badge: { tr: 'Şişirme', en: 'Blow Molding', ar: 'النفخ' },
     method: { tr: 'Şişirme (Blow Molding)', en: 'Blow Molding', ar: 'النفخ (Blow Molding)' },
-    feature: { tr: 'Büyük hacimli kaplar', en: 'Large hollow containers', ar: 'البراميل والعبوات الكبيرة' },
+    feature: { tr: 'Yağ, süt, deterjan & kozmetik şişesi', en: 'Edible oil, milk, detergent & cosmetic bottles', ar: 'عبوات الزيت والحليب والمنظفات والتجميل' },
     pack: { tr: '25 kg Paletli Çuval', en: '25 kg Palletized Bags', ar: 'أكياس 25 كجم على طبليات' },
     title: {
-      tr: 'HDPE 6200 — Ağır Şişirme',
-      en: 'HDPE 6200 — Heavy Blow Molding',
-      ar: 'HDPE 6200 — نفخ للأحجام الكبيرة',
+      tr: 'HDPE 6200 — Şişirme',
+      en: 'HDPE 6200 — Blow Molding',
+      ar: 'HDPE 6200 — للنفخ',
     },
     desc: {
-      tr: 'Bidon, varil ve büyük hacimli içi boş endüstriyel kaplar için yüksek darbe ve çatlama dayanımlı kalite.',
-      en: 'High-strength blow molding grade for drums, jerrycans, and large-volume hollow containers.',
-      ar: 'درجة عالية المتانة لإنتاج البراميل والغالونات والعبوات الصناعية كبيرة الحجم.',
+      tr: 'Sıvı yağ, süt, madeni yağ, kozmetik ve deterjan gibi küçük ve orta hacimli şişeler için yüksek ESCR dayanımlı şişirme kalitesi.',
+      en: 'High-ESCR blow molding grade for small-to-medium bottles including edible oil, milk, lubricant, cosmetic, and detergent containers.',
+      ar: 'درجة نفخ عالية المقاومة للتشقق للعبوات الصغيرة والمتوسطة مثل زيوت الطعام والحليب والمنظفات ومستحضرات التجميل.',
     },
   },
   {
@@ -438,19 +636,19 @@ const PRODUCTS = [
     polymer: 'HDPE',
     category: 'blow',
     image: 'assets/images/sevkiyat-paletleri.jpg',
-    badge: { tr: 'Şişirme', en: 'Blow Molding', ar: 'النفخ' },
-    method: { tr: 'Şişirme (Blow Molding)', en: 'Blow Molding', ar: 'النفخ (Blow Molding)' },
-    feature: { tr: 'Yüksek ESCR & dayanım', en: 'High ESCR & rigidity', ar: 'مقاومة عالية للتشقق' },
+    badge: { tr: 'Ağır Şişirme', en: 'Heavy Blow', ar: 'نفخ ثقيل' },
+    method: { tr: 'Ağır Şişirme (HBM)', en: 'Heavy Blow Molding', ar: 'نفخ للأحجام الكبيرة' },
+    feature: { tr: '110L’ye kadar varil, ağır bidon & IBC', en: 'Drums up to 110L, heavy jerrycans & IBCs', ar: 'براميل حتى 110 لتر وغالونات ثقيلة' },
     pack: { tr: '25 kg Paletli Çuval', en: '25 kg Palletized Bags', ar: 'أكياس 25 كجم على طبليات' },
     title: {
-      tr: 'HDPE HBM5510 — Şişirme',
-      en: 'HDPE HBM5510 — Blow Molding',
-      ar: 'HDPE HBM5510 — للنفخ',
+      tr: 'HDPE HBM5510 — Ağır Şişirme',
+      en: 'HDPE HBM5510 — Heavy Blow Molding',
+      ar: 'HDPE HBM5510 — نفخ للأحجام الكبيرة',
     },
     desc: {
-      tr: 'Kimyasal, madeni yağ ve deterjan bidonları ile endüstriyel şişirme uygulamalarında dengeli performans sunar.',
-      en: 'Balanced blow molding performance for chemical, lubricant, detergent containers and industrial bottles.',
-      ar: 'أداء متوازن لعبوات الكيماويات وزيوت المحركات والمنظفات والتطبيقات الصناعية.',
+      tr: '110 litreye kadar varil, ağır hizmet bidonları, tarım tankları ve IBC tanklar için yüksek eriyik ve darbe dayanımlı kalite.',
+      en: 'High melt-strength blow molding grade for open-top drums up to 110L, heavy-duty jerrycans, agricultural tanks, and IBCs.',
+      ar: 'درجة عالية المتانة لإنتاج البراميل حتى 110 لتر والغالونات الثقيلة وخزانات الزراعة وعبوات IBC.',
     },
   },
   {
@@ -459,19 +657,19 @@ const PRODUCTS = [
     polymer: 'HDPE',
     category: 'film',
     image: 'assets/images/aspc-palet-stok.jpg',
-    badge: { tr: 'Film / Boru', en: 'Film / Pipe', ar: 'أفلام / أنابيب' },
-    method: { tr: 'Film & Ekstrüzyon', en: 'Film & Extrusion', ar: 'أفلام وبثق' },
-    feature: { tr: 'Poşet, sulama & koruge', en: 'Bags, irrigation & corrugated', ar: 'أكياس وأنابيب ري' },
+    badge: { tr: 'Film', en: 'Film', ar: 'أفلام' },
+    method: { tr: 'Film Ekstrüzyon', en: 'Film Extrusion', ar: 'بثق الأفلام' },
+    feature: { tr: 'Market & atlet poşeti, hışır film', en: 'Grocery & T-shirt bags, paper-like films', ar: 'أكياس التسوق والسوبرماركت والأفلام القوية' },
     pack: { tr: '25 kg Paletli Çuval', en: '25 kg Palletized Bags', ar: 'أكياس 25 كجم على طبليات' },
     title: {
-      tr: 'HDPE EX5 — Film & Boru',
-      en: 'HDPE EX5 — Film & Pipe',
-      ar: 'HDPE EX5 — للأفلام والأنابيب',
+      tr: 'HDPE EX5 — Film',
+      en: 'HDPE EX5 — Film',
+      ar: 'HDPE EX5 — للأفلام',
     },
     desc: {
-      tr: 'Market poşeti, atlet/tişört poşet ve alışveriş torbası üretimi; ayrıca sulama ve koruge borularda yaygın kullanılır.',
-      en: 'For grocery bags, T-shirt bags, shopping bags, and also widely used in irrigation and corrugated pipes.',
-      ar: 'لأكياس السوبرماركت وأكياس التسوق، كما يُستخدم بكثرة في أنابيب الري والأنابيب المموجة.',
+      tr: 'Yüksek yırtılma ve delinme direnci sunan market poşeti, atlet/tişört poşet, hışır torba ve endüstriyel ambalaj filmleri için.',
+      en: 'High-molecular-weight blown film grade for paper-like films, grocery & T-shirt bags, and high-strength industrial wrapping.',
+      ar: 'درجة عالية المتانة لأكياس السوبرماركت وأكياس التسوق وأفلام التغليف الصناعية المقاومة للتمزق.',
     },
   },
   {
@@ -482,7 +680,7 @@ const PRODUCTS = [
     image: 'assets/images/dorse-palet-hdpe.jpg',
     badge: { tr: 'Film', en: 'Film', ar: 'أفلام' },
     method: { tr: 'Film Ekstrüzyon', en: 'Film Extrusion', ar: 'بثق الأفلام' },
-    feature: { tr: 'İnce & yüksek mukavemet', en: 'High-strength thin film', ar: 'أفلام رقيقة عالية المتانة' },
+    feature: { tr: 'İnce hışır poşet, market torbası & astar', en: 'Thin carrier bags, grocery sacks & liners', ar: 'أكياس التسوق الرقيقة وأفلام التبطين' },
     pack: { tr: '25 kg Paletli Çuval', en: '25 kg Palletized Bags', ar: 'أكياس 25 كجم على طبليات' },
     title: {
       tr: 'HDPE HFI 5110 — Film',
@@ -490,30 +688,30 @@ const PRODUCTS = [
       ar: 'HDPE HFI 5110 — للأفلام',
     },
     desc: {
-      tr: 'Yüksek yırtılma ve delinme direnci gerektiren ince hışır poşet, market torbası ve endüstriyel ambalaj filmleri için.',
-      en: 'High tear and puncture resistance for thin carrier bags, grocery bags, and industrial liner films.',
-      ar: 'مقاومة عالية للتمزق والثقب لأكياس التسوق الرقيقة وأفلام التغليف الصناعية.',
+      tr: 'Yüksek yırtılma ve delinme direnci gerektiren ince hışır poşet, market torbası ve çok katlı endüstriyel ambalaj filmleri için.',
+      en: 'High tear and puncture resistance for thin carrier bags, grocery sacks, and multi-wall industrial liner films.',
+      ar: 'مقاومة عالية للتمزق والثقب لأكياس التسوق الرقيقة وأفلام التغليف الصناعية متعددة الطبقات.',
     },
   },
   {
     id: 'hdpe-3840',
     code: '3840',
-    polymer: 'HDPE',
-    category: 'injection',
+    polymer: 'MD/HDPE',
+    category: 'roto',
     image: 'assets/images/ilam-tir-yukleme.jpg',
-    badge: { tr: 'Enjeksiyon', en: 'Injection', ar: 'الحقن' },
-    method: { tr: 'Enjeksiyon / Genel Amaçlı', en: 'Injection / General Purpose', ar: 'حقن للأغراض العامة' },
-    feature: { tr: 'Kasa, kova, ev eşyası', en: 'Crates, buckets, houseware', ar: 'صناديق ودلاء وأدوات منزلية' },
+    badge: { tr: 'Rotasyon • UV', en: 'Rotomolding • UV', ar: 'قولبة دورانية • UV' },
+    method: { tr: 'Rotasyonel Kalıplama (UV)', en: 'Rotational Molding (UV)', ar: 'القولبة الدورانية (UV)' },
+    feature: { tr: 'Su deposu, septik tank & büyük kaplar', en: 'Water & septic tanks, large containers', ar: 'خزانات المياه والصرف والعبوات الكبيرة' },
     pack: { tr: '25 kg Paletli Çuval', en: '25 kg Palletized Bags', ar: 'أكياس 25 كجم على طبليات' },
     title: {
-      tr: 'HDPE 3840 — Enjeksiyon',
-      en: 'HDPE 3840 — Injection',
-      ar: 'HDPE 3840 — للحقن',
+      tr: 'MD/HDPE 3840 — Rotasyonel Kalıplama',
+      en: 'MD/HDPE 3840 — Rotational Molding',
+      ar: 'MD/HDPE 3840 — القولبة الدورانية',
     },
     desc: {
-      tr: 'Genel amaçlı kalıplama ve enjeksiyon üretimi; kasa, kova ve ev eşyası gibi sert plastik ürünler için uygundur.',
-      en: 'General-purpose injection molding grade suited for rigid products such as crates, buckets, and housewares.',
-      ar: 'درجة حقن للأغراض العامة مناسبة للصناديق والدلاء والأدوات المنزلية الصلبة.',
+      tr: 'Su depoları, septik tanklar ve dış mekan içi boş büyük kaplar için UV katkılı rotasyonel kalıplama (3840UA) kalitesi.',
+      en: 'UV-stabilized rotational molding grade (3840UA) engineered for water storage tanks, septic systems, and large hollow bins.',
+      ar: 'درجة قولبة دورانية معالجة ضد UV (3840UA) مخصصة لخزانات المياه وخزانات الصرف والعبوات الصناعية الكبيرة.',
     },
   },
   {
@@ -587,7 +785,7 @@ const PRODUCTS = [
     image: 'assets/images/aspc-palet-stok.jpg',
     badge: { tr: 'LDPE Film', en: 'LDPE Film', ar: 'أفلام LDPE' },
     method: { tr: 'LDPE Film Ekstrüzyon', en: 'LDPE Film Extrusion', ar: 'بثق أفلام LDPE' },
-    feature: { tr: 'Esnek & şeffaf ambalaj', en: 'Flexible & clear packaging', ar: 'تغليف مرن وشفاف' },
+    feature: { tr: 'Şeffaf ambalaj, tekstil & kilitli poşet', en: 'Clear packaging, textile & zip-lock bags', ar: 'تغليف شفاف وأكياس المنسوجات' },
     pack: { tr: '25 kg Paletli Çuval', en: '25 kg Palletized Bags', ar: 'أكياس 25 كجم على طبليات' },
     title: {
       tr: 'LDPE LFI2047A — Film',
@@ -608,7 +806,7 @@ const PRODUCTS = [
     image: 'assets/images/sevkiyat-paletleri.jpg',
     badge: { tr: 'LDPE Film', en: 'LDPE Film', ar: 'أفلام LDPE' },
     method: { tr: 'LDPE Film Ekstrüzyon', en: 'LDPE Film Extrusion', ar: 'بثق أفلام LDPE' },
-    feature: { tr: 'İnce & genel amaçlı film', en: 'Thin & general-purpose film', ar: 'أفلام رقيقة للأغراض العامة' },
+    feature: { tr: 'Naylon torba, tarım & laminasyon filmi', en: 'General bags, agricultural & lamination film', ar: 'أكياس النايلون والأفلام الزراعية' },
     pack: { tr: '25 kg Paletli Çuval', en: '25 kg Palletized Bags', ar: 'أكياس 25 كجم على طبليات' },
     title: {
       tr: 'LDPE LFI2119 — Film',
@@ -759,6 +957,7 @@ const CATEGORY_ICONS = {
   injection: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>',
   film: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="12" r="5"/><circle cx="8" cy="12" r="1.5"/><path d="M8 7h11a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H8"/></svg>',
   ldpe: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16l-2 14H6L4 6z"/><path d="M9 6V4a3 3 0 0 1 6 0v2"/></svg>',
+  roto: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12v11a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V7z"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M6 12h12"/><path d="M6 16h12"/></svg>',
   pipe: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="7" cy="12" rx="4" ry="7"/><ellipse cx="7" cy="12" rx="1.6" ry="3"/><path d="M7 5h10c2.2 0 4 3.13 4 7s-1.8 7-4 7H7"/></svg>',
 };
 
@@ -838,6 +1037,133 @@ function renderProducts() {
     .join('');
 }
 
+function renderComparisonTable() {
+  const tbody = document.getElementById('compareTableBody');
+  const table = document.getElementById('compareTable');
+  if (!tbody || !table) return;
+  const t = I18N[currentLang];
+
+  // Update CSS custom properties for mobile stacked table labels
+  table.style.setProperty('--col-polymer', `"${t.colPolymer}"`);
+  table.style.setProperty('--col-method', `"${t.colMethod}"`);
+  table.style.setProperty('--col-uv', `"${t.colUv}"`);
+  table.style.setProperty('--col-usage', `"${t.colUsage}"`);
+  table.style.setProperty('--col-action', `"${t.colAction}"`);
+
+  tbody.innerHTML = PRODUCTS.map((p) => {
+    const isHighFlowUv = p.code === '52B18 UV';
+    const isUv = p.code.includes('UV') || p.code === '3840';
+    const uvHtml = isHighFlowUv
+      ? `<span class="tbl-uv-badge">${t.uvHighFlow}</span>`
+      : isUv
+      ? `<span class="tbl-uv-badge">${t.uvStabilized}</span>`
+      : `<span class="tbl-uv-standard">${t.uvStandard}</span>`;
+
+    const waMsg =
+      currentLang === 'en'
+        ? `Hello Evren Polietilen, I would like a current price quote for ${p.title.en} (Code: ${p.polymer} ${p.code}).`
+        : currentLang === 'ar'
+        ? `مرحباً إيفرين بولي إيثيلين، أود الحصول على عرض سعر حالي لمنتج ${p.title.ar} (الكود: ${p.polymer} ${p.code}).`
+        : `Merhaba Evren Polietilen, ${p.title.tr} (Kod: ${p.polymer} ${p.code}) için güncel fiyat teklifi almak istiyorum.`;
+
+    return `
+      <tr>
+        <th scope="row"><span class="tbl-code-pill mono">${p.code}</span></th>
+        <td><span class="tbl-polymer-tag mono">${p.polymer}</span></td>
+        <td>${p.method[currentLang]}</td>
+        <td>${uvHtml}</td>
+        <td>${p.feature[currentLang]}</td>
+        <td><a href="${buildWaLink(waMsg)}" target="_blank" rel="noopener noreferrer" class="tbl-wa-link">${t.tblAskBtn}</a></td>
+      </tr>
+    `;
+  }).join('');
+}
+
+// Tonnage / Pallet / Bag Calculator
+let calcUnit = 'ton';
+const KG_PER_BAG = 25;
+const BAGS_PER_PALLET = 55;
+const KG_PER_PALLET = KG_PER_BAG * BAGS_PER_PALLET; // 1375 kg
+const PALLETS_PER_TRUCK = 18;
+const KG_PER_TRUCK = KG_PER_PALLET * PALLETS_PER_TRUCK; // 24750 kg
+
+function updateCalculator() {
+  const amountInput = document.getElementById('calcAmount');
+  const gradeSelect = document.getElementById('calcGrade');
+  const unitSuffix = document.getElementById('calcUnitSuffix');
+  const outWeight = document.getElementById('calcOutWeight');
+  const outTons = document.getElementById('calcOutTons');
+  const outBags = document.getElementById('calcOutBags');
+  const outPallets = document.getElementById('calcOutPallets');
+  const outTruck = document.getElementById('calcOutTruck');
+  const truckPercent = document.getElementById('calcTruckPercent');
+  const progressFill = document.getElementById('calcProgressFill');
+  const calcWaBtn = document.getElementById('calcWaBtn');
+  if (!amountInput || !outWeight) return;
+
+  const t = I18N[currentLang];
+  const locale = currentLang === 'tr' ? 'tr-TR' : currentLang === 'ar' ? 'en-US' : 'en-US';
+  const fmtInt = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 });
+  const fmtDec1 = new Intl.NumberFormat(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const fmtDec2 = new Intl.NumberFormat(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+  const suffixLabels = {
+    ton: t.unitTon,
+    pallet: t.unitPallet,
+    bag: t.unitBag.split(' ')[0],
+    truck: t.unitTruck,
+  };
+  if (unitSuffix) unitSuffix.textContent = suffixLabels[calcUnit] || t.unitTon;
+
+  const rawVal = parseFloat(amountInput.value);
+  const val = Number.isFinite(rawVal) && rawVal > 0 ? rawVal : 0;
+
+  let totalKg = 0;
+  if (calcUnit === 'ton') totalKg = val * 1000;
+  else if (calcUnit === 'pallet') totalKg = val * KG_PER_PALLET;
+  else if (calcUnit === 'bag') totalKg = val * KG_PER_BAG;
+  else if (calcUnit === 'truck') totalKg = val * KG_PER_TRUCK;
+
+  const totalTons = totalKg / 1000;
+  const bags = Math.ceil(totalKg / KG_PER_BAG);
+  const pallets = totalKg / KG_PER_PALLET;
+  const trucks = totalKg / KG_PER_TRUCK;
+  const pct = Math.round(trucks * 100);
+
+  outWeight.textContent = `${fmtInt.format(Math.round(totalKg))} kg`;
+  outTons.textContent = `${fmtDec2.format(totalTons)} ${t.unitTon}`;
+  outBags.textContent = fmtInt.format(bags);
+  outPallets.textContent = fmtDec1.format(pallets);
+  outTruck.textContent = fmtDec2.format(trucks);
+  if (truckPercent) {
+    truckPercent.textContent = currentLang === 'tr' ? `%${pct}` : `${pct}%`;
+  }
+  if (progressFill) {
+    progressFill.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+  }
+
+  if (calcWaBtn) {
+    const gradeVal = gradeSelect?.value?.trim();
+    const kgStr = fmtInt.format(Math.round(totalKg));
+    const tonStr = fmtDec2.format(totalTons);
+    const bagStr = fmtInt.format(bags);
+    const palletStr = fmtDec1.format(pallets);
+
+    let msg = '';
+    if (currentLang === 'en') {
+      const mat = gradeVal ? `${gradeVal}` : 'HDPE / LDPE raw material';
+      msg = `Hello Evren Polietilen, I would like a current price quote for ${mat}:\n• Quantity: ${tonStr} Tons (${kgStr} kg)\n• Approx. ${bagStr} bags (25 kg) / ${palletStr} pallets`;
+    } else if (currentLang === 'ar') {
+      const mat = gradeVal ? `${gradeVal}` : 'خام HDPE / LDPE';
+      msg = `مرحباً إيفرين بولي إيثيلين، أود الحصول على عرض سعر حالي لـ ${mat}:\n• الكمية: ${tonStr} طن (${kgStr} كجم)\n• تقريباً ${bagStr} كيس (25 كجم) / ${palletStr} طبلية`;
+    } else {
+      const mat = gradeVal ? `${gradeVal}` : 'HDPE / LDPE hammadde';
+      msg = `Merhaba Evren Polietilen, ${mat} için güncel fiyat teklifi almak istiyorum:\n• Miktar: ${tonStr} Ton (${kgStr} kg)\n• Yaklaşık ${bagStr} çuval (25 kg) / ${palletStr} palet`;
+    }
+    calcWaBtn.href = buildWaLink(msg);
+  }
+}
+
 function renderSectors() {
   const grid = document.getElementById('sectorGrid');
   grid.innerHTML = SECTORS.map(
@@ -906,7 +1232,32 @@ function applyLanguage(lang) {
     if (btn) btn.href = defaultWaUrl;
   });
 
+  const customWaBtn = document.getElementById('customRequestWaBtn');
+  if (customWaBtn) {
+    const customMsg =
+      lang === 'en'
+        ? 'Hello Evren Polietilen, I would like pricing and availability for a product/grade not listed on your website: '
+        : lang === 'ar'
+        ? 'مرحباً إيفرين بولي إيثيلين، أود الاستفسار عن سعر وتوفر منتج/درجة غير مدرجة في موقعكم: '
+        : 'Merhaba Evren Polietilen, sitenizde listelenmeyen bir ürün/kalite için fiyat ve tedarik bilgisi almak istiyorum: ';
+    customWaBtn.href = buildWaLink(customMsg);
+  }
+
+  const catalogPdfBtn = document.getElementById('catalogPdfBtn');
+  if (catalogPdfBtn) {
+    const pdfMap = {
+      tr: ['assets/evren-polietilen-urun-listesi-tr.pdf', 'Evren-Polietilen-Urun-Listesi-TR.pdf'],
+      en: ['assets/evren-polietilen-urun-listesi-en.pdf', 'Evren-Polietilen-Product-List-EN.pdf'],
+      ar: ['assets/evren-polietilen-urun-listesi-ar.pdf', 'Evren-Polietilen-Product-List-AR.pdf'],
+    };
+    const [href, filename] = pdfMap[lang] || pdfMap.tr;
+    catalogPdfBtn.setAttribute('href', href);
+    catalogPdfBtn.setAttribute('download', filename);
+  }
+
   renderProducts();
+  renderComparisonTable();
+  updateCalculator();
   renderSectors();
   renderGallery();
 }
@@ -933,6 +1284,42 @@ document.getElementById('productSearch').addEventListener('input', (e) => {
   currentSearch = e.target.value;
   renderProducts();
 });
+
+// Calculator unit switcher, input & presets
+const calcUnitBtns = document.querySelectorAll('.calc-unit-btn');
+const calcAmountEl = document.getElementById('calcAmount');
+const calcGradeEl = document.getElementById('calcGrade');
+
+function setCalcUnit(unit, newVal) {
+  calcUnit = unit;
+  calcUnitBtns.forEach((btn) => {
+    const active = btn.dataset.unit === unit;
+    btn.classList.toggle('is-active', active);
+    btn.setAttribute('aria-pressed', String(active));
+  });
+  if (calcAmountEl) {
+    const stepMap = { ton: '0.5', pallet: '1', bag: '10', truck: '0.5' };
+    calcAmountEl.step = stepMap[unit] || '1';
+    if (newVal !== undefined) calcAmountEl.value = String(newVal);
+  }
+  updateCalculator();
+}
+
+calcUnitBtns.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const defaults = { ton: 5, pallet: 5, bag: 100, truck: 1 };
+    setCalcUnit(btn.dataset.unit, defaults[btn.dataset.unit]);
+  });
+});
+
+document.querySelectorAll('.calc-preset-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    setCalcUnit(btn.dataset.presetUnit, btn.dataset.presetVal);
+  });
+});
+
+if (calcAmountEl) calcAmountEl.addEventListener('input', updateCalculator);
+if (calcGradeEl) calcGradeEl.addEventListener('change', updateCalculator);
 
 // Mobile menu toggle
 const mobileMenuBtn = document.getElementById('mobileMenuBtn');

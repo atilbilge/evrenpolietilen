@@ -78,7 +78,7 @@
             "name": "Hangi HDPE ve LDPE kalite kodlarını tedarik ediyorsunuz?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "HDPE Şişirme (BL3, 6200, HBM5510), HDPE Film (EX5, HFI 5110), HDPE Enjeksiyon (3840, 62N07 UV, 54B04 UV, 52B18 UV), LDPE Film (LFI2047A, LFI2119) ve Polyethylene Compound boru kalitelerini tedarik ediyoruz."
+              "text": "HDPE Şişirme (BL3, 6200, HBM5510), HDPE Film (EX5, HFI 5110), HDPE Enjeksiyon (62N07 UV, 54B04 UV, 52B18 UV), Rotasyonel Kalıplama (MD/HDPE 3840), LDPE Film (LFI2047A, LFI2119) ve Polyethylene Compound boru kalitelerini tedarik ediyoruz."
             }
           },
           {
@@ -112,6 +112,14 @@
               "@type": "Answer",
               "text": "Evet, yurt içi 81 il teslimatının yanı sıra Avrupa, Akdeniz ve bölge ülkelerine ihracat sevkiyatı da gerçekleştiriyoruz."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Listede olmayan bir ürün veya kalite talep edebilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Sitede yer alan kodların dışında farklı HDPE, LDPE, LLDPE, PP ve diğer polimer kaliteleri için de +90 533 257 90 48 numaralı telefon ve WhatsApp hattımızdan bize ulaşabilirsiniz; ihtiyacınıza uygun ürünü ilk el kaynaklardan tedarik ediyoruz."
+            }
           }
         ]
       },
@@ -121,11 +129,11 @@
         "name": "HDPE ve LDPE Polietilen Hammadde Kaliteleri",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "HDPE BL3 — Şişirme (Blow Molding)" },
-          { "@type": "ListItem", "position": 2, "name": "HDPE 6200 — Ağır Şişirme" },
-          { "@type": "ListItem", "position": 3, "name": "HDPE HBM5510 — Şişirme" },
-          { "@type": "ListItem", "position": 4, "name": "HDPE EX5 — Film & Boru" },
+          { "@type": "ListItem", "position": 2, "name": "HDPE 6200 — Şişirme (Küçük–Orta Şişe)" },
+          { "@type": "ListItem", "position": 3, "name": "HDPE HBM5510 — Ağır Şişirme (Varil & Büyük Bidon)" },
+          { "@type": "ListItem", "position": 4, "name": "HDPE EX5 — Yüksek Mukavemetli Film" },
           { "@type": "ListItem", "position": 5, "name": "HDPE HFI 5110 — Film" },
-          { "@type": "ListItem", "position": 6, "name": "HDPE 3840 — Enjeksiyon" },
+          { "@type": "ListItem", "position": 6, "name": "MD/HDPE 3840 — Rotasyonel Kalıplama (UV)" },
           { "@type": "ListItem", "position": 7, "name": "HDPE 62N07 UV — Enjeksiyon (UV Katkılı)" },
           { "@type": "ListItem", "position": 8, "name": "HDPE 54B04 UV — Enjeksiyon (UV Katkılı)" },
           { "@type": "ListItem", "position": 9, "name": "HDPE 52B18 UV — Enjeksiyon (Yüksek Akışkanlı UV)" },
@@ -145,7 +153,7 @@
     rel="stylesheet">
   <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='36' fill='%231d2635'/%3E%3Cpath d='M4 100 A96 32 0 0 1 196 100' transform='rotate(-28 100 100)' fill='none' stroke-linecap='round' stroke='%235ec9b0' stroke-width='13'/%3E%3Cpath d='M100 34 L157 67 L157 133 L100 166 L43 133 L43 67 Z' fill='%231d2635' stroke='%23ffffff' stroke-width='15' stroke-linejoin='round'/%3E%3Ccircle cx='100' cy='100' r='21' fill='%235ec9b0'/%3E%3Cpath d='M196 100 A96 32 0 0 1 4 100' transform='rotate(-28 100 100)' fill='none' stroke-linecap='round' stroke='%231d2635' stroke-width='27'/%3E%3Cpath d='M196 100 A96 32 0 0 1 4 100' transform='rotate(-28 100 100)' fill='none' stroke-linecap='round' stroke='%235ec9b0' stroke-width='13'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=42">
+  <link rel="stylesheet" href="styles.css?v=45">
 </head>
 
 <body>
@@ -507,7 +515,7 @@
     <!-- Products Section -->
     <section class="section" id="urunler">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header section-header-row">
           <div>
             <span class="section-kicker" data-i18n="productsKicker">ÜRÜN KATALOĞU</span>
             <h2 class="section-title" data-i18n="productsTitle">HDPE &amp; LDPE Polietilen Kaliteleri</h2>
@@ -515,6 +523,33 @@
               Kalite koduna veya işleme yöntemine göre filtreleyin, güncel tonaj fiyatı için tek tıkla WhatsApp'tan
               teklif alın.
             </p>
+          </div>
+          <div class="section-header-actions">
+            <a href="#hesaplayici" class="btn btn-outline-dark btn-sm">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="2" width="16" height="20" rx="2" />
+                <line x1="8" y1="6" x2="16" y2="6" />
+                <line x1="8" y1="10" x2="8" y2="10.01" />
+                <line x1="12" y1="10" x2="12" y2="10.01" />
+                <line x1="16" y1="10" x2="16" y2="10.01" />
+                <line x1="8" y1="14" x2="8" y2="14.01" />
+                <line x1="12" y1="14" x2="12" y2="14.01" />
+                <line x1="16" y1="14" x2="16" y2="14.01" />
+                <line x1="8" y1="18" x2="16" y2="18" />
+              </svg>
+              <span data-i18n="jumpCalcBtn">Tonaj Hesapla</span>
+            </a>
+            <a href="assets/evren-polietilen-urun-listesi-tr.pdf" download="Evren-Polietilen-Urun-Listesi-TR.pdf"
+              class="btn btn-primary btn-sm" id="catalogPdfBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span data-i18n="downloadPdfBtn">Ürün Listesi İndir (PDF)</span>
+            </a>
           </div>
         </div>
 
@@ -531,6 +566,8 @@
               data-i18n="filterFilm">HDPE Film</button>
             <button type="button" class="filter-tab" data-filter="ldpe" role="tab" aria-selected="false"
               data-i18n="filterLdpe">LDPE Film</button>
+            <button type="button" class="filter-tab" data-filter="roto" role="tab" aria-selected="false"
+              data-i18n="filterRoto">Rotasyon</button>
             <button type="button" class="filter-tab" data-filter="pipe" role="tab" aria-selected="false"
               data-i18n="filterPipe">Boru &amp; Compound</button>
           </div>
@@ -545,14 +582,168 @@
         <!-- Product Grid -->
         <div class="product-grid" id="productGrid">
           <noscript>
-            <p>HDPE BL3 (Şişirme), HDPE 6200 (Ağır Şişirme), HDPE HBM5510 (Şişirme), HDPE EX5 (Film &amp; Boru), HDPE HFI 5110 (Film), HDPE 3840 (Enjeksiyon), HDPE 62N07 UV, HDPE 54B04 UV, HDPE 52B18 UV, LDPE LFI2047A (Film), LDPE LFI2119 (Film) ve Polyethylene Compound (Boru) — Güncel fiyat için: +90 533 257 90 48.</p>
+            <p>HDPE BL3 (Şişirme), HDPE 6200 (Şişirme — Şişe), HDPE HBM5510 (Ağır Şişirme — Varil &amp; Bidon), HDPE EX5 (Film), HDPE HFI 5110 (Film), MD/HDPE 3840 (Rotasyonel Kalıplama — Su Deposu &amp; Tank), HDPE 62N07 UV, HDPE 54B04 UV, HDPE 52B18 UV, LDPE LFI2047A (Film), LDPE LFI2119 (Film) ve Polyethylene Compound (Boru) — Güncel fiyat için: +90 533 257 90 48.</p>
           </noscript>
+        </div>
+
+        <div class="custom-request-card">
+          <div class="custom-request-text">
+            <h3 data-i18n="customTitle">Aradığınız ürün listede yok mu?</h3>
+            <p data-i18n="customDesc">Yukarıdaki kodların dışında farklı HDPE, LDPE, LLDPE, PP veya diğer polimer kaliteleri için de bize ulaşın; talebinize uygun ürünü ilk el kaynaklardan sizin için tedarik edelim.</p>
+          </div>
+          <a href="https://wa.me/905332579048" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" id="customRequestWaBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z" />
+            </svg>
+            <span data-i18n="customWaBtn">Özel Ürün Talebi Gönder</span>
+          </a>
+        </div>
+
+        <!-- Product Comparison Table (Side-by-Side Technical Summary) -->
+        <div class="compare-block" id="karsilastirma">
+          <div class="compare-header">
+            <div>
+              <span class="section-kicker" data-i18n="compareKicker">TEKNİK ÖZET</span>
+              <h3 class="compare-title" id="compareTableTitle" data-i18n="compareTitle">Ürün Kodları Karşılaştırma Tablosu</h3>
+              <p class="compare-subtitle" data-i18n="compareSubtitle">Tüm HDPE ve LDPE kalitelerini işleme yöntemi, UV dayanımı ve kullanım alanına göre yan yana inceleyin.</p>
+            </div>
+          </div>
+
+          <div tabindex="0" role="region" aria-labelledby="compareTableTitle" class="table-wrapper">
+            <table class="compare-table" id="compareTable">
+              <caption class="visually-hidden" data-i18n="compareTitle">Ürün Kodları Karşılaştırma Tablosu</caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="colCode">Kod</th>
+                  <th scope="col" data-i18n="colPolymer">Polimer</th>
+                  <th scope="col" data-i18n="colMethod">İşleme Yöntemi</th>
+                  <th scope="col" data-i18n="colUv">UV / Özellik</th>
+                  <th scope="col" data-i18n="colUsage">Kullanım Alanı</th>
+                  <th scope="col" data-i18n="colAction">Teklif</th>
+                </tr>
+              </thead>
+              <tbody id="compareTableBody">
+                <!-- Populated by app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tonnage / Pallet / Bag Calculator Section -->
+    <section class="section section-alt" id="hesaplayici">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="calcKicker">LOJİSTİK &amp; TONAJ HESAPLAYICI</span>
+            <h2 class="section-title" data-i18n="calcTitle">Tonaj, Palet ve 25 kg Çuval Hesaplayıcı</h2>
+            <p class="section-subtitle" data-i18n="calcSubtitle">İhtiyacınız olan miktarı girin; kaç çuval, kaç palet ve tırın ne kadarı ettiğini anında hesaplayıp tek tıkla fiyat isteyin.</p>
+          </div>
+        </div>
+
+        <div class="calc-card">
+          <div class="calc-inputs">
+            <div class="calc-field">
+              <span class="calc-label" data-i18n="calcUnitLabel">Hesaplama Birimi</span>
+              <div class="calc-unit-group" role="radiogroup" aria-label="Hesaplama Birimi">
+                <button type="button" class="calc-unit-btn is-active" data-unit="ton" aria-pressed="true" data-i18n="unitTon">Ton</button>
+                <button type="button" class="calc-unit-btn" data-unit="pallet" aria-pressed="false" data-i18n="unitPallet">Palet</button>
+                <button type="button" class="calc-unit-btn" data-unit="bag" aria-pressed="false" data-i18n="unitBag">Çuval (25 kg)</button>
+                <button type="button" class="calc-unit-btn" data-unit="truck" aria-pressed="false" data-i18n="unitTruck">Tır</button>
+              </div>
+            </div>
+
+            <div class="calc-input-row">
+              <div class="calc-field">
+                <label for="calcAmount" class="calc-label" data-i18n="calcAmountLabel">Miktar</label>
+                <div class="calc-number-wrap">
+                  <input type="number" id="calcAmount" value="5" min="0.025" max="100000" step="0.5" inputmode="decimal">
+                  <span class="calc-unit-suffix mono" id="calcUnitSuffix">Ton</span>
+                </div>
+              </div>
+
+              <div class="calc-field">
+                <label for="calcGrade" class="calc-label" data-i18n="calcGradeLabel">Ürün Kodu (Opsiyonel)</label>
+                <select id="calcGrade">
+                  <option value="" data-i18n="calcGradeAny">Genel HDPE / LDPE</option>
+                  <option value="HDPE BL3">HDPE BL3 — Şişirme</option>
+                  <option value="HDPE 6200">HDPE 6200 — Şişirme (Şişe)</option>
+                  <option value="HDPE HBM5510">HDPE HBM5510 — Ağır Şişirme (Varil)</option>
+                  <option value="HDPE EX5">HDPE EX5 — Film</option>
+                  <option value="HDPE HFI 5110">HDPE HFI 5110 — Film</option>
+                  <option value="MD/HDPE 3840">MD/HDPE 3840 — Rotasyon (Su Deposu)</option>
+                  <option value="HDPE 62N07 UV">HDPE 62N07 UV — Enjeksiyon</option>
+                  <option value="HDPE 54B04 UV">HDPE 54B04 UV — Enjeksiyon</option>
+                  <option value="HDPE 52B18 UV">HDPE 52B18 UV — Enjeksiyon</option>
+                  <option value="LDPE LFI2047A">LDPE LFI2047A — Film</option>
+                  <option value="LDPE LFI2119">LDPE LFI2119 — Film</option>
+                  <option value="PE Compound">Polyethylene Compound — Boru</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="calc-presets">
+              <span class="calc-presets-label" data-i18n="calcPresetsLabel">Hızlı Seçim:</span>
+              <button type="button" class="calc-preset-btn" data-preset-unit="ton" data-preset-val="1" data-i18n="preset1">1 Ton</button>
+              <button type="button" class="calc-preset-btn" data-preset-unit="ton" data-preset-val="5" data-i18n="preset2">5 Ton</button>
+              <button type="button" class="calc-preset-btn" data-preset-unit="pallet" data-preset-val="10" data-i18n="preset3">10 Palet</button>
+              <button type="button" class="calc-preset-btn" data-preset-unit="truck" data-preset-val="1" data-i18n="preset4">1 Tır (24,75 Ton)</button>
+            </div>
+
+            <p class="calc-footnote" data-i18n="calcFootnote">
+              * Standart 25 kg orijinal çuval, 1 palet ≈ 1.375 kg (55 çuval) ve 1 tır ≈ 24.750 kg (18 palet) baz alınarak hesaplanır.
+            </p>
+          </div>
+
+          <div class="calc-summary">
+            <div class="calc-summary-head">
+              <span class="calc-summary-kicker" data-i18n="calcResultKicker">TAHMİNİ SEVKİYAT ÖZETİ</span>
+              <span class="calc-truck-badge mono" id="calcTruckPercent">%20</span>
+            </div>
+
+            <div class="calc-metrics">
+              <div class="calc-metric-box">
+                <span class="calc-metric-label" data-i18n="calcResWeight">Toplam Ağırlık</span>
+                <output class="calc-metric-val mono" id="calcOutWeight" for="calcAmount">5.000 kg</output>
+                <span class="calc-metric-sub mono" id="calcOutTons">5,00 Ton</span>
+              </div>
+              <div class="calc-metric-box">
+                <span class="calc-metric-label" data-i18n="calcResBags">25 kg Çuval</span>
+                <output class="calc-metric-val mono" id="calcOutBags" for="calcAmount">200</output>
+                <span class="calc-metric-sub" data-i18n="calcResBagsUnit">Orijinal Çuval</span>
+              </div>
+              <div class="calc-metric-box">
+                <span class="calc-metric-label" data-i18n="calcResPallets">Tahmini Palet</span>
+                <output class="calc-metric-val mono" id="calcOutPallets" for="calcAmount">3,6</output>
+                <span class="calc-metric-sub" data-i18n="calcResPalletsUnit">Streçli Palet</span>
+              </div>
+              <div class="calc-metric-box">
+                <span class="calc-metric-label" data-i18n="calcResTruck">Tır Doluluğu</span>
+                <output class="calc-metric-val mono" id="calcOutTruck" for="calcAmount">0,20</output>
+                <span class="calc-metric-sub" data-i18n="calcResTruckUnit">Standart Tır</span>
+              </div>
+            </div>
+
+            <div class="calc-progress-track" aria-hidden="true">
+              <div class="calc-progress-fill" id="calcProgressFill" style="width: 20%"></div>
+            </div>
+
+            <a href="https://wa.me/905332579048" target="_blank" rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-lg btn-full calc-wa-btn" id="calcWaBtn">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z" />
+              </svg>
+              <span data-i18n="calcWaCta">Bu Miktarla WhatsApp'tan Fiyat Al</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Advantages Section -->
-    <section class="section section-alt" id="avantajlar">
+    <section class="section" id="avantajlar">
       <div class="container">
         <div class="section-header">
           <div>
@@ -587,6 +778,45 @@
               çuvallarında, streçli paletler halinde sevkiyat yapıyoruz.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- Process Section (3 Steps: Order to Delivery) -->
+    <section class="section section-alt" id="surec">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker" data-i18n="processKicker">NASIL ÇALIŞIYORUZ?</span>
+            <h2 class="section-title" data-i18n="processTitle">Siparişten Teslimata 3 Adımda Hızlı Tedarik</h2>
+            <p class="section-subtitle" data-i18n="processSubtitle">Aracısız ve deposuz hızlı akış modelimizle fabrikanızın hammadde ihtiyacını bekletmeden karşılıyoruz.</p>
+          </div>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <div class="process-step-top">
+              <span class="process-badge mono">01</span>
+              <span class="process-arrow" aria-hidden="true">→</span>
+            </div>
+            <h3 data-i18n="step1Title">Kod &amp; Tonaj Paylaşın</h3>
+            <p data-i18n="step1Desc">İhtiyacınız olan HDPE veya LDPE kalite kodunu, miktarı ve teslimat ilini telefon ya da WhatsApp üzerinden iletin.</p>
+          </li>
+          <li class="process-step">
+            <div class="process-step-top">
+              <span class="process-badge mono">02</span>
+              <span class="process-arrow" aria-hidden="true">→</span>
+            </div>
+            <h3 data-i18n="step2Title">Aracısız Anlık Fiyat Alın</h3>
+            <p data-i18n="step2Desc">İlk el kaynaklardan günlük piyasa ve kur verisine göre aracı komisyonu olmadan en rekabetçi fiyat teklifinizi hemen alın.</p>
+          </li>
+          <li class="process-step">
+            <div class="process-step-top">
+              <span class="process-badge mono">03</span>
+            </div>
+            <h3 data-i18n="step3Title">Anlaşmalı Lojistikle Adrese Teslim</h3>
+            <p data-i18n="step3Desc">Onayınızla birlikte orijinal 25 kg streçli paletler anlaşmalı nakliye firmalarımızla 81 ile veya ihracat noktanıza güvenle sevk edilir.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -694,7 +924,7 @@
         <div class="faq-list" id="faqList">
           <details class="faq-item" open>
             <summary data-i18n="faq1Q">Hangi HDPE ve LDPE kalite kodlarını tedarik ediyorsunuz?</summary>
-            <p data-i18n="faq1A">HDPE Şişirme (BL3, 6200, HBM5510), HDPE Film (EX5, HFI 5110), HDPE Enjeksiyon (3840, 62N07 UV, 54B04 UV, 52B18 UV), LDPE Film (LFI2047A, LFI2119) ve Polyethylene Compound boru kalitelerini doğrudan kaynaktan tedarik ediyoruz.</p>
+            <p data-i18n="faq1A">HDPE Şişirme (BL3, 6200, HBM5510), HDPE Film (EX5, HFI 5110), HDPE Enjeksiyon (62N07 UV, 54B04 UV, 52B18 UV), Rotasyonel Kalıplama (MD/HDPE 3840), LDPE Film (LFI2047A, LFI2119) ve Polyethylene Compound boru kalitelerini doğrudan kaynaktan tedarik ediyoruz.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq2Q">Türkiye'nin hangi illerine sevkiyat yapıyorsunuz?</summary>
@@ -711,6 +941,10 @@
           <details class="faq-item">
             <summary data-i18n="faq5Q">Yurt dışına ihracat yapıyor musunuz?</summary>
             <p data-i18n="faq5A">Evet, yurt içi 81 il teslimatının yanı sıra Avrupa, Akdeniz ve bölge ülkelerine ihracat sevkiyatı da gerçekleştiriyoruz.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq6Q">Listede olmayan bir ürün veya kalite talep edebilir miyim?</summary>
+            <p data-i18n="faq6A">Evet. Sitede yer alan kodların dışında farklı HDPE, LDPE, LLDPE, PP ve diğer polimer kaliteleri için de +90 533 257 90 48 numaralı telefon ve WhatsApp hattımızdan bize ulaşabilirsiniz; ihtiyacınıza uygun ürünü ilk el kaynaklardan tedarik ediyoruz.</p>
           </details>
         </div>
       </div>
@@ -811,18 +1045,20 @@
                   <option value="" data-i18n="optSelect">Seçiniz...</option>
                   <optgroup label="HDPE Şişirme (Blow Molding)">
                     <option value="HDPE BL3 (Şişirme)">HDPE BL3 — Şişirme (5L'ye kadar şişe/bidon)</option>
-                    <option value="HDPE 6200 (Şişirme)">HDPE 6200 — Şişirme (Bidon, varil)</option>
-                    <option value="HDPE HBM5510 (Şişirme)">HDPE HBM5510 — Şişirme</option>
+                    <option value="HDPE 6200 (Şişirme)">HDPE 6200 — Şişirme (Yağ, süt, deterjan şişesi)</option>
+                    <option value="HDPE HBM5510 (Ağır Şişirme)">HDPE HBM5510 — Ağır Şişirme (Varil, büyük bidon)</option>
                   </optgroup>
                   <optgroup label="HDPE Film">
-                    <option value="HDPE EX5 (Film / Boru)">HDPE EX5 — Film &amp; Sulama/Koruge Boru</option>
-                    <option value="HDPE HFI 5110 (Film)">HDPE HFI 5110 — Film</option>
+                    <option value="HDPE EX5 (Film)">HDPE EX5 — Yüksek Mukavemetli Film</option>
+                    <option value="HDPE HFI 5110 (Film)">HDPE HFI 5110 — İnce Film</option>
                   </optgroup>
                   <optgroup label="HDPE Enjeksiyon">
-                    <option value="HDPE 3840 (Enjeksiyon)">HDPE 3840 — Enjeksiyon (Genel Amaçlı)</option>
                     <option value="HDPE 62N07 UV (Enjeksiyon)">HDPE 62N07 UV — Enjeksiyon (UV Katkılı)</option>
                     <option value="HDPE 54B04 UV (Enjeksiyon)">HDPE 54B04 UV — Enjeksiyon (UV Katkılı)</option>
                     <option value="HDPE 52B18 UV (Enjeksiyon)">HDPE 52B18 UV — Enjeksiyon (Yüksek Akışkanlı UV)</option>
+                  </optgroup>
+                  <optgroup label="Rotasyonel Kalıplama">
+                    <option value="MD/HDPE 3840 (Rotasyon)">MD/HDPE 3840 — Rotasyon (Su deposu, tank, UV)</option>
                   </optgroup>
                   <optgroup label="LDPE (Alçak Yoğunluklu Polietilen)">
                     <option value="LDPE LFI2047A (Film)">LDPE LFI2047A — Film</option>
@@ -922,8 +1158,10 @@
       <div class="footer-right">
         <nav class="footer-links" aria-label="Alt Menü">
           <a href="/#urunler" data-i18n="navProducts">HDPE &amp; LDPE Ürünleri</a>
+          <a href="/#karsilastirma" data-i18n="navCompare">Karşılaştırma</a>
+          <a href="/#hesaplayici" data-i18n="navCalc">Tonaj Hesaplayıcı</a>
+          <a href="/#surec" data-i18n="navProcess">Nasıl Çalışıyoruz?</a>
           <a href="/#avantajlar" data-i18n="navAdvantages">Neden Biz?</a>
-          <a href="/#sektorler" data-i18n="navSectors">Sektörler</a>
           <a href="/#sss" data-i18n="navFaq">SSS</a>
           <a href="/#teklif" data-i18n="navContact">İletişim</a>
           <a href="/llms.txt">llms.txt</a>
@@ -978,7 +1216,7 @@
     </div>
   </dialog>
 
-  <script src="app.js?v=42" defer></script>
+  <script src="app.js?v=45" defer></script>
 </body>
 
 </html>
