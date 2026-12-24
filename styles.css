@@ -2138,24 +2138,23 @@ html[dir="rtl"] .field select {
 .site-footer {
   background: var(--navy-deep);
   color: #cbd5e1;
-  padding: 2.5rem 0;
+  padding: 3rem 0 1.75rem;
   border-top: 1px solid rgba(94, 201, 176, 0.14);
 }
 
-.footer-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 1.5rem;
-  flex-wrap: wrap;
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1.1fr) minmax(0, 0.95fr);
+  gap: 2.25rem;
+  align-items: start;
 }
 
 .footer-logo-lockup {
-  margin-bottom: 0.65rem;
+  margin-bottom: 0.75rem;
 }
 
 .footer-logo-svg {
-  height: 52px;
+  height: 46px;
   width: auto;
   display: block;
   direction: ltr;
@@ -2163,43 +2162,73 @@ html[dir="rtl"] .field select {
 }
 
 .footer-legal {
-  margin: 0.35rem 0 0.2rem;
-  font-size: 0.88rem;
+  margin: 0 0 0.35rem;
+  font-size: 0.86rem;
   color: #f8fafc;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .footer-meta,
 .footer-copy {
-  margin: 0;
+  margin: 0.15rem 0 0;
   font-size: 0.82rem;
   color: #94a3b8;
 }
 
-.footer-right {
-  text-align: end;
+.footer-col-title {
+  margin: 0 0 0.85rem;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
 }
 
 .footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 0.5rem 1.1rem;
-  margin-bottom: 0.75rem;
-  font-size: 0.84rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem 1.25rem;
+  font-size: 0.86rem;
   color: #cbd5e1;
 }
 
-.footer-links a:hover {
+.footer-links a:hover,
+.footer-contact-links a:hover {
   color: var(--accent-light);
 }
 
 .footer-phone {
   display: inline-block;
-  font-size: 1.1rem;
+  font-size: 1.12rem;
   font-weight: 700;
   color: var(--accent-light);
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.65rem;
+}
+
+.footer-phone:hover {
+  color: #a7f3d0;
+}
+
+.footer-contact-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.86rem;
+  color: #cbd5e1;
+}
+
+.footer-pdf-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.footer-bottom {
+  margin-top: 2.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-inline-end: 11rem;
 }
 
 /* Floating WhatsApp */
@@ -2440,11 +2469,12 @@ html[dir="rtl"] .field select {
   .section {
     padding: 3rem 0;
   }
-  .footer-right {
-    text-align: start;
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.75rem;
   }
-  .footer-links {
-    justify-content: flex-start;
+  .footer-bottom {
+    padding-inline-end: 0;
   }
   .site-footer {
     padding-bottom: 6.25rem;

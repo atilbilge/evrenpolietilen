@@ -185,6 +185,9 @@ const I18N = {
     formSubmit: 'WhatsApp Üzerinden Teklif İste',
     formSuccessText: 'Teklif mesajınız hazırlandı ve WhatsApp açılıyor. Otomatik açılmazsa aşağıdaki bağlantıya tıklayın:',
     formOpenWa: "WhatsApp'ta Aç",
+    footerNavTitle: 'Hızlı Bağlantılar',
+    footerContactTitle: 'İletişim & Katalog',
+    footerRfqLink: 'Hızlı Teklif Formu',
     footerCopy: '© 2026 Evren Polietilen — Tüm hakları saklıdır.',
     floatingWa: 'WhatsApp Teklif',
     mobileCall: 'Hemen Ara',
@@ -381,6 +384,9 @@ const I18N = {
     formSubmit: 'Request Quote via WhatsApp',
     formSuccessText: 'Your quote message is ready and WhatsApp is opening. If it did not open automatically, click below:',
     formOpenWa: 'Open in WhatsApp',
+    footerNavTitle: 'Quick Links',
+    footerContactTitle: 'Contact & Catalog',
+    footerRfqLink: 'Quick RFQ Form',
     footerCopy: '© 2026 Evren Polietilen — All rights reserved.',
     floatingWa: 'WhatsApp Quote',
     mobileCall: 'Call Now',
@@ -573,6 +579,9 @@ const I18N = {
     formSubmit: 'اطلب عرض السعر عبر واتساب',
     formSuccessText: 'تم تجهيز رسالة طلب السعر وجاري فتح واتساب. إذا لم يفتح تلقائياً اضغط أدناه:',
     formOpenWa: 'فتح في واتساب',
+    footerNavTitle: 'روابط سريعة',
+    footerContactTitle: 'التواصل والكتالوج',
+    footerRfqLink: 'نموذج طلب السعر السريع',
     footerCopy: '© 2026 إيفرين بولي إيثيلين — جميع الحقوق محفوظة.',
     floatingWa: 'عرض سعر واتساب',
     mobileCall: 'اتصل الآن',
@@ -1243,17 +1252,19 @@ function applyLanguage(lang) {
     customWaBtn.href = buildWaLink(customMsg);
   }
 
-  const catalogPdfBtn = document.getElementById('catalogPdfBtn');
-  if (catalogPdfBtn) {
-    const pdfMap = {
-      tr: ['assets/evren-polietilen-urun-listesi-tr.pdf', 'Evren-Polietilen-Urun-Listesi-TR.pdf'],
-      en: ['assets/evren-polietilen-urun-listesi-en.pdf', 'Evren-Polietilen-Product-List-EN.pdf'],
-      ar: ['assets/evren-polietilen-urun-listesi-ar.pdf', 'Evren-Polietilen-Product-List-AR.pdf'],
-    };
-    const [href, filename] = pdfMap[lang] || pdfMap.tr;
-    catalogPdfBtn.setAttribute('href', href);
-    catalogPdfBtn.setAttribute('download', filename);
-  }
+  const pdfMap = {
+    tr: ['assets/evren-polietilen-urun-listesi-tr.pdf', 'Evren-Polietilen-Urun-Listesi-TR.pdf'],
+    en: ['assets/evren-polietilen-urun-listesi-en.pdf', 'Evren-Polietilen-Product-List-EN.pdf'],
+    ar: ['assets/evren-polietilen-urun-listesi-ar.pdf', 'Evren-Polietilen-Product-List-AR.pdf'],
+  };
+  const [pdfHref, pdfFilename] = pdfMap[lang] || pdfMap.tr;
+  ['catalogPdfBtn', 'footerPdfBtn'].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.setAttribute('href', pdfHref);
+      el.setAttribute('download', pdfFilename);
+    }
+  });
 
   renderProducts();
   renderComparisonTable();
