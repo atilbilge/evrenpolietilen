@@ -187,7 +187,7 @@ for (const lang of ['en', 'ar']) {
         const w = Number(wMatch[1]);
         const updated = inner
           .replace(/<circle cx="12"/, `<circle cx="${w - 12}"`)
-          .replaceAll('<text x="21"', `<text x="${w - 21}" text-anchor="end" direction="rtl"`);
+          .replaceAll('<text x="21"', `<text x="${w - 21}" text-anchor="start" direction="rtl"`);
         return `<g class="map-tooltip-inner">${updated}</g>`;
       }
     );
