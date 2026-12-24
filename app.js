@@ -1194,8 +1194,8 @@ function renderGallery() {
     (item, idx) => `
       <button type="button" class="gallery-item" data-gallery-idx="${idx}" aria-label="${item.caption[currentLang]}">
         <picture>
-          <source srcset="assets/images/pro/thumbs/${item.stem}.webp?v=41" type="image/webp">
-          <img src="assets/images/pro/thumbs/${item.stem}.jpg?v=41" alt="${item.caption[currentLang]}" loading="lazy" decoding="async" width="640" height="480">
+          <source srcset="/assets/images/pro/thumbs/${item.stem}.webp?v=41" type="image/webp">
+          <img src="/assets/images/pro/thumbs/${item.stem}.jpg?v=41" alt="${item.caption[currentLang]}" loading="lazy" decoding="async" width="640" height="480">
         </picture>
         <span class="gallery-zoom-badge" aria-hidden="true">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
@@ -1256,9 +1256,9 @@ function applyLanguage(lang) {
   }
 
   const pdfMap = {
-    tr: ['assets/evren-polietilen-urun-listesi-tr.pdf', 'Evren-Polietilen-Urun-Listesi-TR.pdf'],
-    en: ['assets/evren-polietilen-urun-listesi-en.pdf', 'Evren-Polietilen-Product-List-EN.pdf'],
-    ar: ['assets/evren-polietilen-urun-listesi-ar.pdf', 'Evren-Polietilen-Product-List-AR.pdf'],
+    tr: ['/assets/evren-polietilen-urun-listesi-tr.pdf', 'Evren-Polietilen-Urun-Listesi-TR.pdf'],
+    en: ['/assets/evren-polietilen-urun-listesi-en.pdf', 'Evren-Polietilen-Product-List-EN.pdf'],
+    ar: ['/assets/evren-polietilen-urun-listesi-ar.pdf', 'Evren-Polietilen-Product-List-AR.pdf'],
   };
   const [pdfHref, pdfFilename] = pdfMap[lang] || pdfMap.tr;
   ['catalogPdfBtn', 'footerPdfBtn'].forEach((id) => {
@@ -1276,9 +1276,19 @@ function applyLanguage(lang) {
   renderGallery();
 }
 
-// Language switcher
+// Language switcher (navigates between /, /en/, and /ar/ preserving hash)
+const LANG_PATHS = { tr: '/', en: '/en/', ar: '/ar/' };
 document.querySelectorAll('.lang-btn').forEach((btn) => {
-  btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
+  btn.addEventListener('click', () => {
+    const targetLang = btn.dataset.lang;
+    if (!targetLang || targetLang === currentLang) return;
+    const targetPath = LANG_PATHS[targetLang];
+    if (targetPath && window.location.protocol !== 'file:') {
+      window.location.href = targetPath + (window.location.hash || '');
+    } else {
+      applyLanguage(targetLang);
+    }
+  });
 });
 
 // Product filters
@@ -1361,7 +1371,7 @@ document.getElementById('galleryGrid').addEventListener('click', (e) => {
   if (!trigger) return;
   const item = GALLERY[Number(trigger.dataset.galleryIdx)];
   if (!item) return;
-  lightboxImg.src = `assets/images/pro/${item.stem}.webp?v=6`;
+  lightboxImg.src = `/assets/images/pro/${item.stem}.webp?v=6`;
   lightboxImg.alt = item.caption[currentLang];
   lightboxCaption.textContent = item.caption[currentLang];
   lightboxDialog.showModal();
@@ -1566,8 +1576,15 @@ rfqForm.addEventListener('submit', (e) => {
   observer.observe(rfqCard);
 })();
 
-// Initial render
-applyLanguage('tr');
+// Initial render based on page language (/, /en/, /ar/)
+const initialLang = ['tr', 'en', 'ar'].includes(document.documentElement.lang)
+  ? document.documentElement.lang
+  : window.location.pathname.startsWith('/en')
+  ? 'en'
+  : window.location.pathname.startsWith('/ar')
+  ? 'ar'
+  : 'tr';
+applyLanguage(initialLang);
 
 // Randomized outgoing dispatch pulses from Izmir to Turkey & Export routes
 (() => {
