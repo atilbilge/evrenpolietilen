@@ -153,7 +153,7 @@
     rel="stylesheet">
   <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%231d2635' stroke='%235ec9b0' stroke-width='6'/%3E%3Cg transform='translate(100 100) scale(0.76) translate(-100 -100)'%3E%3Cpath d='M4 100 A96 32 0 0 1 196 100' transform='rotate(-28 100 100)' fill='none' stroke-linecap='round' stroke='%235ec9b0' stroke-width='14'/%3E%3Cpath d='M100 34 L157 67 L157 133 L100 166 L43 133 L43 67 Z' fill='%231d2635' stroke='%23ffffff' stroke-width='16' stroke-linejoin='round'/%3E%3Ccircle cx='100' cy='100' r='22' fill='%235ec9b0'/%3E%3Cpath d='M196 100 A96 32 0 0 1 4 100' transform='rotate(-28 100 100)' fill='none' stroke-linecap='round' stroke='%231d2635' stroke-width='28'/%3E%3Cpath d='M196 100 A96 32 0 0 1 4 100' transform='rotate(-28 100 100)' fill='none' stroke-linecap='round' stroke='%235ec9b0' stroke-width='14'/%3E%3C/g%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=48">
+  <link rel="stylesheet" href="styles.css?v=49">
 </head>
 
 <body>
@@ -376,85 +376,12 @@
             <!-- Dynamic randomized outgoing pulses layer (populated by app.js) -->
             <g id="dynamicPulses" class="route-pulse-dot" pointer-events="none"></g>
 
-            <!-- Interactive Hover Nodes (labels reveal cleanly on hover/focus) -->
-            <!-- Node 1: Export Network -->
-            <g class="map-node" tabindex="0" role="group" aria-label="İhracat Ağı">
-              <circle class="node-hit" cx="706" cy="132" r="44" fill="transparent" />
-              <circle cx="706" cy="132" r="24" fill="url(#exportGlow)" />
-              <circle cx="706" cy="132" r="10" stroke="rgba(147, 197, 253, 0.45)" stroke-width="1.2"
-                class="node-ring" />
-              <circle cx="706" cy="132" r="4.8" fill="#1d2635" stroke="#93C5FD" stroke-width="2.2" class="node-core" />
-              <g class="map-tooltip" transform="translate(720, 80)">
-                <g class="map-tooltip-inner">
-                  <rect width="176" height="44" rx="9" fill="rgba(20, 27, 39, 0.94)" stroke="rgba(94, 201, 176, 0.45)"
-                    stroke-width="1" />
-                  <circle cx="16" cy="22" r="4" fill="#93C5FD" />
-                  <text x="28" y="19" fill="#F8FAFC" font-family="Manrope, Plus Jakarta Sans, sans-serif" font-size="12"
-                    font-weight="700" data-i18n="routeExportTitle">İhracat Ağı</text>
-                  <text x="28" y="34" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="10.2"
-                    data-i18n="routeExportSub">Avrupa &amp; bölge pazarları</text>
-                </g>
-              </g>
-            </g>
-
-            <!-- Node 2: Izmir / 81 Provinces Hub -->
-            <g class="map-node" tabindex="0" role="group" aria-label="İzmir • 81 İl">
-              <circle class="node-hit" cx="808" cy="204" r="52" fill="transparent" />
-              <circle cx="808" cy="204" r="44" fill="url(#izmirGlow)" />
-              <circle cx="808" cy="204" r="14" stroke="rgba(94, 201, 176, 0.55)" stroke-width="1.3" class="node-ring" />
-              <circle cx="808" cy="204" r="6.8" fill="#5EC9B0" stroke="#FFFFFF" stroke-width="2.4" class="node-core" />
-              <circle cx="870" cy="198" r="3.4" fill="#E6F7F3" stroke="#5EC9B0" stroke-width="1.6" />
-              <g class="map-tooltip" transform="translate(654, 224)">
-                <g class="map-tooltip-inner">
-                  <rect width="166" height="44" rx="9" fill="rgba(20, 27, 39, 0.95)" stroke="rgba(94, 201, 176, 0.65)"
-                    stroke-width="1.2" />
-                  <circle cx="16" cy="22" r="4.5" fill="#5EC9B0" />
-                  <text x="28" y="19" fill="#FFFFFF" font-family="Manrope, Plus Jakarta Sans, sans-serif" font-size="12"
-                    font-weight="700" data-i18n="routeHubTitle">İzmir • 81 İl</text>
-                  <text x="28" y="34" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="10.2"
-                    data-i18n="routeHubSub">Aracısız hemen teslim</text>
-                </g>
-              </g>
-            </g>
-
-            <!-- Node 3: Producer Source -->
-            <g class="map-node" tabindex="0" role="group" aria-label="Üretici Kaynağı">
-              <circle class="node-hit" cx="962" cy="240" r="48" fill="transparent" />
-              <circle cx="962" cy="240" r="32" fill="url(#sourceGlow)" />
-              <circle cx="962" cy="240" r="12" stroke="rgba(140, 224, 204, 0.5)" stroke-width="1.2" class="node-ring" />
-              <circle cx="962" cy="240" r="5.8" fill="#8CE0CC" stroke="#1d2635" stroke-width="2.2" class="node-core" />
-              <g class="map-tooltip" transform="translate(918, 260)">
-                <g class="map-tooltip-inner">
-                  <rect width="184" height="44" rx="9" fill="rgba(20, 27, 39, 0.94)" stroke="rgba(140, 224, 204, 0.52)"
-                    stroke-width="1.1" />
-                  <circle cx="16" cy="22" r="4.5" fill="#8CE0CC" />
-                  <text x="28" y="19" fill="#F8FAFC" font-family="Manrope, Plus Jakarta Sans, sans-serif" font-size="12"
-                    font-weight="700" data-i18n="routeOriginTitle">Üretici Kaynağı</text>
-                  <text x="28" y="34" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="10.2"
-                    data-i18n="routeOriginSub">Doğrudan fabrika tedariki</text>
-                </g>
-              </g>
-            </g>
-
-            <!-- Node 4: South-West / Med Export Network -->
-            <g class="map-node" tabindex="0" role="group" aria-label="İhracat Ağı">
-              <circle class="node-hit" cx="738" cy="264" r="44" fill="transparent" />
-              <circle cx="738" cy="264" r="22" fill="url(#exportGlow)" />
-              <circle cx="738" cy="264" r="9.5" stroke="rgba(147, 197, 253, 0.45)" stroke-width="1.2"
-                class="node-ring" />
-              <circle cx="738" cy="264" r="4.5" fill="#1d2635" stroke="#93C5FD" stroke-width="2" class="node-core" />
-              <g class="map-tooltip" transform="translate(566, 282)">
-                <g class="map-tooltip-inner">
-                  <rect width="176" height="44" rx="9" fill="rgba(20, 27, 39, 0.94)" stroke="rgba(94, 201, 176, 0.45)"
-                    stroke-width="1" />
-                  <circle cx="16" cy="22" r="4" fill="#93C5FD" />
-                  <text x="28" y="19" fill="#F8FAFC" font-family="Manrope, Plus Jakarta Sans, sans-serif" font-size="12"
-                    font-weight="700" data-i18n="routeExportTitle">İhracat Ağı</text>
-                  <text x="28" y="34" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="10.2"
-                    data-i18n="routeExportSouthSub">Akdeniz &amp; Orta Doğu</text>
-                </g>
-              </g>
-            </g>
+            <!-- Ambient Node Glows (behind hero content) -->
+            <circle cx="706" cy="132" r="24" fill="url(#exportGlow)" />
+            <circle cx="808" cy="204" r="44" fill="url(#izmirGlow)" />
+            <circle cx="870" cy="198" r="3.4" fill="#E6F7F3" stroke="#5EC9B0" stroke-width="1.6" />
+            <circle cx="962" cy="240" r="32" fill="url(#sourceGlow)" />
+            <circle cx="738" cy="264" r="22" fill="url(#exportGlow)" />
           </g>
         </g>
       </svg>
@@ -510,6 +437,89 @@
           </div>
         </div>
       </div>
+
+      <!-- Interactive Map Nodes & Compact Tooltips Layer (floats ABOVE hero content) -->
+      <svg class="hero-world-map hero-map-tooltips-layer" dir="ltr" viewBox="0 0 1200 560"
+        preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg"
+        aria-label="Tedarik ağı etkileşimli noktaları">
+        <g class="hero-map-shift">
+          <g class="hero-route-layer">
+            <!-- Node 1: Export Network -->
+            <g class="map-node" tabindex="0" role="group" aria-label="İhracat Ağı">
+              <circle class="node-hit" cx="706" cy="132" r="36" fill="transparent" />
+              <circle cx="706" cy="132" r="10" stroke="rgba(147, 197, 253, 0.45)" stroke-width="1.2"
+                class="node-ring" />
+              <circle cx="706" cy="132" r="4.8" fill="#1d2635" stroke="#93C5FD" stroke-width="2.2" class="node-core" />
+              <g class="map-tooltip" transform="translate(720, 86)">
+                <g class="map-tooltip-inner">
+                  <rect width="144" height="34" rx="7" fill="rgba(15, 22, 34, 0.96)" stroke="rgba(94, 201, 176, 0.5)"
+                    stroke-width="1" />
+                  <circle cx="12" cy="17" r="3.2" fill="#93C5FD" />
+                  <text x="21" y="14.5" fill="#F8FAFC" font-family="Manrope, Plus Jakarta Sans, sans-serif" font-size="10"
+                    font-weight="700" data-i18n="routeExportTitle">İhracat Ağı</text>
+                  <text x="21" y="26.5" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="8.6"
+                    data-i18n="routeExportSub">Avrupa &amp; bölge pazarları</text>
+                </g>
+              </g>
+            </g>
+
+            <!-- Node 2: Izmir / 81 Provinces Hub -->
+            <g class="map-node" tabindex="0" role="group" aria-label="İzmir • 81 İl">
+              <circle class="node-hit" cx="808" cy="204" r="42" fill="transparent" />
+              <circle cx="808" cy="204" r="14" stroke="rgba(94, 201, 176, 0.55)" stroke-width="1.3" class="node-ring" />
+              <circle cx="808" cy="204" r="6.8" fill="#5EC9B0" stroke="#FFFFFF" stroke-width="2.4" class="node-core" />
+              <g class="map-tooltip" transform="translate(668, 222)">
+                <g class="map-tooltip-inner">
+                  <rect width="136" height="34" rx="7" fill="rgba(15, 22, 34, 0.97)" stroke="rgba(94, 201, 176, 0.7)"
+                    stroke-width="1.1" />
+                  <circle cx="12" cy="17" r="3.5" fill="#5EC9B0" />
+                  <text x="21" y="14.5" fill="#FFFFFF" font-family="Manrope, Plus Jakarta Sans, sans-serif" font-size="10"
+                    font-weight="700" data-i18n="routeHubTitle">İzmir • 81 İl</text>
+                  <text x="21" y="26.5" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="8.6"
+                    data-i18n="routeHubSub">Aracısız hemen teslim</text>
+                </g>
+              </g>
+            </g>
+
+            <!-- Node 3: Producer Source -->
+            <g class="map-node" tabindex="0" role="group" aria-label="Üretici Kaynağı">
+              <circle class="node-hit" cx="962" cy="240" r="38" fill="transparent" />
+              <circle cx="962" cy="240" r="12" stroke="rgba(140, 224, 204, 0.5)" stroke-width="1.2" class="node-ring" />
+              <circle cx="962" cy="240" r="5.8" fill="#8CE0CC" stroke="#1d2635" stroke-width="2.2" class="node-core" />
+              <g class="map-tooltip" transform="translate(918, 258)">
+                <g class="map-tooltip-inner">
+                  <rect width="148" height="34" rx="7" fill="rgba(15, 22, 34, 0.96)" stroke="rgba(140, 224, 204, 0.55)"
+                    stroke-width="1" />
+                  <circle cx="12" cy="17" r="3.5" fill="#8CE0CC" />
+                  <text x="21" y="14.5" fill="#F8FAFC" font-family="Manrope, Plus Jakarta Sans, sans-serif" font-size="10"
+                    font-weight="700" data-i18n="routeOriginTitle">Üretici Kaynağı</text>
+                  <text x="21" y="26.5" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="8.6"
+                    data-i18n="routeOriginSub">Doğrudan fabrika tedariki</text>
+                </g>
+              </g>
+            </g>
+
+            <!-- Node 4: South-West / Med Export Network -->
+            <g class="map-node" tabindex="0" role="group" aria-label="İhracat Ağı">
+              <circle class="node-hit" cx="738" cy="264" r="36" fill="transparent" />
+              <circle cx="738" cy="264" r="9.5" stroke="rgba(147, 197, 253, 0.45)" stroke-width="1.2"
+                class="node-ring" />
+              <circle cx="738" cy="264" r="4.5" fill="#1d2635" stroke="#93C5FD" stroke-width="2" class="node-core" />
+              <g class="map-tooltip" transform="translate(588, 280)">
+                <g class="map-tooltip-inner">
+                  <rect width="144" height="34" rx="7" fill="rgba(15, 22, 34, 0.96)" stroke="rgba(94, 201, 176, 0.5)"
+                    stroke-width="1" />
+                  <circle cx="12" cy="17" r="3.2" fill="#93C5FD" />
+                  <text x="21" y="14.5" fill="#F8FAFC" font-family="Manrope, Plus Jakarta Sans, sans-serif" font-size="10"
+                    font-weight="700" data-i18n="routeExportTitle">İhracat Ağı</text>
+                  <text x="21" y="26.5" fill="#CBD5E1" font-family="Plus Jakarta Sans, sans-serif" font-size="8.6"
+                    data-i18n="routeExportSouthSub">Akdeniz &amp; Orta Doğu</text>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
     </section>
 
     <!-- Products Section -->

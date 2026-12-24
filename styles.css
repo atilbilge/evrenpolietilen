@@ -388,6 +388,10 @@ html[dir="rtl"] .hero-overlay {
   direction: ltr;
 }
 
+.hero-map-tooltips-layer {
+  z-index: 4;
+}
+
 .hero-map-shift {
   transition: transform 0.35s ease;
 }
@@ -2347,6 +2351,9 @@ html[dir="rtl"] .field select {
 @media (max-width: 1024px) {
   .hero-route-layer {
     opacity: 0.3;
+  }
+  .hero-map-tooltips-layer {
+    display: none;
   }
   .product-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
